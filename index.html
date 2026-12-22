@@ -54,7 +54,7 @@ nav#TOC{font-family:system-ui,sans-serif;font-size:.92em;border-block:1px solid 
 <body>
 <header id="title-block-header">
 <h1 class="title">When Millions Decide</h1>
-<p class="subtitle">Introduction and Chapters 1 to 8 (draft)</p>
+<p class="subtitle">Introduction and Chapters 1 to 11 (draft)</p>
 </header>
 <nav id="TOC" role="doc-toc">
 <ul>
@@ -75,6 +75,11 @@ Tipping Points and Common Knowledge</a></li>
 <li><a href="#chapter-7-imitation-and-noise" id="toc-chapter-7-imitation-and-noise">Chapter 7: Imitation and
 Noise</a></li>
 <li><a href="#chapter-8-who-hears-whom" id="toc-chapter-8-who-hears-whom">Chapter 8: Who Hears Whom</a></li>
+<li><a href="#chapter-9-demons-and-feeds" id="toc-chapter-9-demons-and-feeds">Chapter 9: Demons and Feeds</a></li>
+<li><a href="#chapter-10-what-a-vote-says" id="toc-chapter-10-what-a-vote-says">Chapter 10: What a Vote
+Says</a></li>
+<li><a href="#chapter-11-small-groups-big-stakes" id="toc-chapter-11-small-groups-big-stakes">Chapter 11: Small Groups,
+Big Stakes</a></li>
 </ul>
 </nav>
 <h1 class="unnumbered" id="introduction-when-the-numbers-get-large">Introduction: When the
@@ -3501,6 +3506,703 @@ Resolution</em> 41 (1997).</li>
 1915).</li>
 <li>D. Braess, “Über ein Paradoxon aus der Verkehrsplanung,”
 <em>Unternehmensforschung</em> 12 (1968).</li>
+</ul>
+<h1 class="unnumbered" id="chapter-9-demons-and-feeds">Chapter 9: Demons
+and Feeds</h1>
+<aside class="box try"><p class="boxtitle">Try this first</p>
+<p>Open a video or social media app and write down the first ten things
+it shows you. Next to each, note why you think it was chosen. Did you
+ask for it? Did someone you know share it? Or did something decide you
+would keep watching?</p>
+</aside>
+<p>In the film <em>The Truman Show</em>, a man lives in a town that is,
+without his knowledge, a television set. Every person he meets and every
+item of news that reaches him has been selected by the show’s producers.
+He is not stupid. He reasons well from what he sees. The problem is that
+someone else decides what he sees.</p>
+<p>No one lives in Truman’s town. But everyone now lives with some
+selection, because there is far more to read and watch than anyone can.
+The economist and psychologist Herbert Simon put the point in 1971: a
+wealth of information creates a poverty of attention. Someone or
+something must sort. This chapter is about what sorting does to millions
+of people at once.</p>
+<h2 id="measuring-information">Measuring information</h2>
+<p>In 1948 Claude Shannon, an engineer at Bell Laboratories, found a way
+to measure information. The idea is that a message is informative to the
+extent that it surprises. If you are told that the sun rose this
+morning, you learn almost nothing. If you are told the result of a fair
+coin toss, you learn one <strong>bit</strong>: the answer to one
+yes-or-no question that could equally have gone either way.</p>
+<p>A coin that lands heads 99 times in 100 is much less informative to
+watch. Each toss is nearly known in advance, and on average carries only
+about 0.08 of a bit.</p>
+<p>This applies directly to what we read. A source that always takes the
+same side tells you little with each new item, because you could have
+written it yourself. It may be true, well written and enjoyable. But it
+moves your knowledge very little.</p>
+<details class="box math"><summary>Math 9.1: entropy and mutual information</summary>
+<p>A source produces outcome
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+with probability
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">p(x)</annotation></semantics></math>.
+Its <strong>entropy</strong>, the average surprise in bits, is</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo>−</mo><munder><mo>∑</mo><mi>x</mi></munder><mi>p</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><msub><mo>log</mo><mn>2</mn></msub><mi>p</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+H(X) = -\sum_x p(x)\log_2 p(x).
+</annotation></semantics></math></p>
+<p>For a coin with probability
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>
+of heads:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">H = 1</annotation></semantics></math>
+when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">p = 0.5</annotation></semantics></math>,
+about
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.47</mn><annotation encoding="application/x-tex">0.47</annotation></semantics></math>
+when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0.9</mn></mrow><annotation encoding="application/x-tex">p = 0.9</annotation></semantics></math>,
+and about
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.08</mn><annotation encoding="application/x-tex">0.08</annotation></semantics></math>
+when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0.99</mn></mrow><annotation encoding="application/x-tex">p = 0.99</annotation></semantics></math>.</p>
+<p>The <strong>mutual information</strong> between what happens in the
+world,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>,
+and what a source reports,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>,
+is</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>W</mi><mo>;</mo><mi>R</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>H</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>W</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mi>H</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>W</mi><mo>∣</mo><mi>R</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">
+I(W;R) = H(W) - H(W\mid R),
+</annotation></semantics></math></p>
+<p>the amount by which reading the report reduces your uncertainty about
+the world. A source that says the same thing whatever happens has
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">I = 0</annotation></semantics></math>,
+even if every sentence in it is true.</p>
+<p>This is the same formula as the physicist’s entropy in Chapter 1,
+apart from the units. Shannon’s entropy says nothing about whether a
+message is true, important or wise.</p>
+</details>
+<h2 id="the-demon-at-the-door">The demon at the door</h2>
+<p>In 1867 the physicist James Clerk Maxwell imagined a tiny being who
+operates a small door between two halves of a box of gas. It watches the
+molecules. It lets the fast ones through in one direction and the slow
+ones in the other. After a while one side is hot and the other cold,
+apparently without any work being done. That would break the second law
+of thermodynamics.</p>
+<p>The puzzle took a century to settle. The demon has to record what it
+sees, and its memory is finite. Rolf Landauer showed in 1961 that
+erasing information has an unavoidable energy cost, and Charles Bennett
+used this to show that the demon cannot come out ahead.</p>
+<p>Maxwell’s demon is a useful picture for a recommendation system, as
+long as it is treated as a picture. The system does not create any of
+the items. It only opens and closes the door. Yet by choosing which
+pass, it can produce a result very unlike the mixture it started with: a
+room that is all outrage on one side and all cat videos on the other.
+Sorting is a form of power even when nothing is invented and nothing is
+false. The physics says that sorting is never free. It says nothing
+about who pays in the social case, or what the sorter wants. Those are
+the questions to ask.</p>
+<h2 id="when-popularity-feeds-itself">When popularity feeds itself</h2>
+<p>Most ranking systems use what other people have done. What is popular
+is shown more, and what is shown more becomes more popular.</p>
+<p>In 2006 Matthew Salganik, Peter Dodds and Duncan Watts built an
+artificial music market. Thousands of participants listened to songs by
+unknown bands and downloaded those they liked. Some saw no information
+about others. The rest were split into separate “worlds”, each showing
+how often songs had been downloaded in that world. With social
+information, success became more unequal, and also less predictable: a
+song could be a hit in one world and ordinary in another. The best songs
+rarely did very badly and the worst rarely did very well, but for most,
+nearly anything could happen.</p>
+<p>There is a classic toy model of this. An urn holds one red and one
+blue ball. Draw one, put it back, and add another of the same color.
+Repeat. The share of red balls settles down to a definite value, but
+<em>which</em> value is completely random. Run it again and you get a
+different one. Early luck is never swamped, as it was in Chapter 1,
+because it keeps reproducing itself.</p>
+<details class="box math"><summary>Math 9.2: the urn that remembers</summary>
+<p>Start with one red and one blue ball, and after each draw add one of
+the color drawn. After
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+draws the number of times red was drawn is equally likely to be any of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>,</mo><mn>1</mn><mo>,</mo><mi>…</mi><mo>,</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">0, 1, \ldots, n</annotation></semantics></math>.
+For two draws: red twice has probability
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><mo>×</mo><mfrac displaystyle="false"><mn>2</mn><mn>3</mn></mfrac><mo>=</mo><mfrac displaystyle="false"><mn>1</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">\tfrac12\times\tfrac23 = \tfrac13</annotation></semantics></math>,
+once each
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac displaystyle="false"><mn>1</mn><mn>3</mn></mfrac><annotation encoding="application/x-tex">\tfrac13</annotation></semantics></math>,
+and never
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac displaystyle="false"><mn>1</mn><mn>3</mn></mfrac><annotation encoding="application/x-tex">\tfrac13</annotation></semantics></math>.</p>
+<p>So the long-run share of red is uniformly distributed between 0 and
+1. This is called the <em>Pólya urn</em>. Compare tosses of a fair coin,
+where the share is almost certainly close to one half. The difference is
+that draws from the urn are not independent: each changes the odds for
+the next.</p>
+</details>
+<h2 id="what-do-the-feeds-actually-do">What do the feeds actually
+do?</h2>
+<p>It is widely said that algorithms trap people in bubbles and drive
+them to extremes. The evidence is more mixed than the slogan.</p>
+<p>A large group of academic researchers, working with Meta, ran
+experiments around the 2020 US election. In one, users’ Facebook and
+Instagram feeds were switched for three months from ranked to simple
+time order. What people saw changed a great deal. Their political
+attitudes, on the measures used, hardly moved. Three months is short,
+the platforms were a small part of anyone’s life, and the study could
+not say what years of exposure do.</p>
+<p>Exposure to the other side is not automatically a cure either. In a
+2018 experiment by Christopher Bail and colleagues, people paid to
+follow an account retweeting opposing political views ended up, on
+average, somewhat more firmly on their own side, clearly so for one
+group and weakly for the other.</p>
+<p>On speed, a study of Twitter by Soroush Vosoughi, Deb Roy and Sinan
+Aral found that false news stories spread farther and faster than true
+ones, apparently because they were more novel. In Shannon’s terms, they
+were more surprising. Invention is not limited to what happened.</p>
+<p>A fair summary: sorting clearly changes what people see and what
+becomes popular. How much it changes what people believe, and over what
+time, is still being worked out.</p>
+<aside class="box tool"><p class="boxtitle">Thinking tool: what would I have seen otherwise?</p>
+<p>To judge the effect of a selection, you need the comparison: the
+chronological list, a different person’s feed, a newspaper’s front page.
+“I see a lot of this” is not the same as “there is a lot of this”.</p>
+</aside>
+<h2 id="machines-that-argue">Machines that argue</h2>
+<p>Feeds choose among things people wrote. Language models can write new
+ones, and hold a conversation.</p>
+<p>The early evidence says that such conversations can shift opinions. A
+study published in <em>Science</em> in 2025, with about 77,000
+participants in Britain, found that what made an AI more persuasive was
+mainly how it had been trained and prompted to argue, more than its size
+or what it knew about the person. The most persuasive versions packed in
+many checkable claims. Worryingly, the changes that made them more
+persuasive also tended to make them less accurate.</p>
+<p>The same ability can point the other way. In a 2024 study by Thomas
+Costello, Gordon Pennycook and David Rand, people who believed a
+conspiracy theory discussed their evidence with an AI that responded
+point by point. Their belief fell by about a fifth on average, and the
+drop was still there two months later.</p>
+<p>So the question is not only whether machines can persuade. It is what
+they are built to do while persuading, and whether people can tell. I
+should add that this book’s text has itself been drafted with help from
+an AI model, which is one more reason to check its claims against the
+sources.</p>
+<aside class="box frontier"><p class="boxtitle">Frontier: a feed that serves the reader (speculative)</p>
+<p>Nothing in mathematics requires ranking by time spent or by reaction.
+One could rank by what people say afterwards that they were glad to have
+seen, or by what people who usually disagree both find fair. The second
+idea is used in the “community notes” attached to some social media
+posts. Whether such rankings can survive commercially, and resist being
+gamed, is open.</p>
+</aside>
+<h2 id="why-this-matters-for-democracy">Why this matters for
+democracy</h2>
+<p>Every earlier chapter assumed something about where opinions come
+from. The jury theorem needs independent errors. Cascades depend on what
+people can observe. The threshold model depends on how many appear to be
+standing. A sorting system touches all of these at once. It can make
+errors more shared, make one view look more common than it is and decide
+which facts become common knowledge.</p>
+<p>It can also do the reverse. That is why it is more useful to ask of
+any such system what it is optimizing, who can inspect it and whether
+users can choose otherwise, than to ask whether technology is good or
+bad.</p>
+<h2 id="what-we-assumed-8">What we assumed</h2>
+<ul>
+<li><strong>Entropy measures surprise, not truth or value.</strong></li>
+<li><strong>The demon is an analogy.</strong> No law of physics limits
+social sorting in the way Landauer’s principle limits a heat
+engine.</li>
+<li><strong>The experiments are specific.</strong> One platform, country
+or period may not stand for others.</li>
+<li><strong>Persuasion measured soon after a conversation may
+fade,</strong> and people in studies pay more attention than people
+scrolling.</li>
+</ul>
+<h2 id="the-chapter-in-three-sentences-8">The chapter in three
+sentences</h2>
+<p>No one can read everything, so whatever sorts our information shapes
+what millions believe to be happening. Systems that feed popularity back
+into visibility make outcomes unequal and unpredictable. How much
+today’s feeds and AI systems change beliefs is an open, measurable
+question, and the answer depends on what they are built to do.</p>
+<h2 id="sources-and-further-reading-8">Sources and further reading</h2>
+<ul>
+<li>C. E. Shannon, “A Mathematical Theory of Communication,” <em>Bell
+System Technical Journal</em> 27 (1948).</li>
+<li>R. Landauer, “Irreversibility and Heat Generation in the Computing
+Process,” <em>IBM Journal of Research and Development</em> 5
+(1961).</li>
+<li>C. H. Bennett, “The Thermodynamics of Computation: A Review,”
+<em>International Journal of Theoretical Physics</em> 21 (1982).</li>
+<li>M. J. Salganik, P. S. Dodds and D. J. Watts, “Experimental Study of
+Inequality and Unpredictability in an Artificial Cultural Market,”
+<em>Science</em> 311 (2006).</li>
+<li>A. M. Guess and others, “How Do Social Media Feed Algorithms Affect
+Attitudes and Behavior in an Election Campaign?”, <em>Science</em> 381
+(2023).</li>
+<li>C. A. Bail and others, “Exposure to Opposing Views on Social Media
+Can Increase Political Polarization,” <em>PNAS</em> 115 (2018).</li>
+<li>S. Vosoughi, D. Roy and S. Aral, “The Spread of True and False News
+Online,” <em>Science</em> 359 (2018).</li>
+<li>K. Hackenburg and others, “The Levers of Political Persuasion with
+Conversational Artificial Intelligence,” <em>Science</em> 390
+(2025).</li>
+<li>T. H. Costello, G. Pennycook and D. G. Rand, “Durably Reducing
+Conspiracy Beliefs through Dialogues with AI,” <em>Science</em> 385
+(2024).</li>
+</ul>
+<h1 class="unnumbered" id="chapter-10-what-a-vote-says">Chapter 10: What
+a Vote Says</h1>
+<aside class="box try"><p class="boxtitle">Try this first</p>
+<p>Think of a sports team you support. What does your support change
+about its results? Now think of the last time you defended the team in
+an argument. What was the point? Keep both answers. This chapter
+suggests that much of politics is closer to the second than to the
+first.</p>
+</aside>
+<p>Chapter 1 ended with a puzzle. In a large electorate your vote will
+almost certainly not change the result. Yet hundreds of millions of
+people vote, many queue for hours, and some travel across a country to
+do it. Are they confused?</p>
+<p>This chapter offers several answers. None is complete, and they are
+not rivals: a single voter can be moved by all of them at once.</p>
+<h2 id="the-arithmetic-of-caring-about-others">The arithmetic of caring
+about others</h2>
+<p>The first answer is that the puzzle was posed too narrowly. It asked
+what the voter gains for herself. Suppose she cares about everyone
+affected.</p>
+<p>The chance of casting the deciding vote in a close election among
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+people is small, roughly in proportion to 1 over
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+if we allow for real uncertainty about the outcome. But the number of
+people affected is large, roughly in proportion to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>.
+Multiply the two and the size cancels. A voter who cares even moderately
+about her fellow citizens can reasonably think the hour is well spent,
+in a village or in a nation. Aaron Edlin, Andrew Gelman and Noah Kaplan
+set out this argument in 2007.</p>
+<details class="box math"><summary>Math 10.1: why size can cancel</summary>
+<p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>
+be the chance of being decisive,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>
+the benefit to you of your side winning,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+the number of people affected,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>
+the average benefit to each,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math>
+how much you value another person’s benefit compared with your own, and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>
+the cost of voting. Voting is worthwhile if</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mspace width="0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>B</mi><mo>+</mo><mi>α</mi><mi>N</mi><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>&gt;</mo><mi>c</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">
+p\,(B + \alpha N b) &gt; c.
+</annotation></semantics></math></p>
+<p>With
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>≈</mo><mi>K</mi><mi>/</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">p \approx K/N</annotation></semantics></math>
+for some constant
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>,
+the left side is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mi>B</mi><mi>/</mi><mi>N</mi><mo>+</mo><mi>K</mi><mi>α</mi><mi>b</mi></mrow><annotation encoding="application/x-tex">K B/N + K\alpha b</annotation></semantics></math>.
+The selfish term vanishes as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+grows. The altruistic term does not.</p>
+<p>Note the assumption
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>≈</mo><mi>K</mi><mi>/</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">p\approx K/N</annotation></semantics></math>.
+It holds when you are unsure what share the two sides will get, in a
+range that includes half. If you were sure that the share was not one
+half, Chapter 1 showed that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>
+would be far smaller.</p>
+</details>
+<h2 id="the-team-scarf">The team scarf</h2>
+<p>The second answer is that voting is expressive. You wear a team’s
+colors knowing that the scarf will not score. It says who you are and
+whom you stand with.</p>
+<p>Geoffrey Brennan and Loren Lomasky argued that this changes how
+people choose, not only whether they vote. In a shop, you pay for what
+you pick and get it. At the ballot box, your pick almost certainly does
+not decide what you get. So it is cheap to vote for what feels right,
+admirable or loyal, even if you would not choose it were the decision
+yours alone.</p>
+<h2 id="the-signal">The signal</h2>
+<p>A third answer looks at who is watching. The economist Michael Spence
+showed how a costly act can carry information: a difficult qualification
+tells an employer something even if the courses taught nothing useful,
+because it is easier for some people to complete than for others.</p>
+<p>Robin Hanson, with Kevin Simler in <em>The Elephant in the
+Brain</em>, argues that a great deal of behavior is signaling of this
+kind, and that we are often not aware of it, or would rather not be.
+Political talk is a clear candidate. A strong opinion on a distant
+question can show loyalty to a group. The more awkward or costly the
+opinion is to hold, the more convincing the loyalty it shows.</p>
+<p>If this is right, some things that look like errors are not errors at
+all from the holder’s point of view. A belief can be poor as a
+description of the world and excellent as a membership card. Dan Kahan
+and colleagues found that people who were better with numbers were
+sometimes <em>more</em> divided when the same table of figures was
+presented as being about gun control than about a skin cream, apparently
+using their skill to reach the answer their side preferred.</p>
+<p>The idea is powerful and dangerous in equal measure. It is very hard
+to test, and it is tempting to apply only to other people.</p>
+<h2 id="cheap-mistakes">Cheap mistakes</h2>
+<p>The fourth answer was put sharply by Bryan Caplan in <em>The Myth of
+the Rational Voter</em>. Being careful is work. If a mistaken belief
+costs you nothing personally, and holding it is pleasant, there is
+little reason to check it. He calls this <strong>rational
+irrationality</strong>: each person behaves sensibly, and the sum can be
+a bad policy that a majority wanted.</p>
+<p>This matters for Chapter 2. Some people hope that ignorance does no
+harm in large numbers, since uninformed votes scatter and cancel,
+leaving the informed to decide. This is called the <strong>miracle of
+aggregation</strong>, and as the studio audience showed, the arithmetic
+is sound. It needs the errors to scatter. If many people share a bias,
+say in judging the effects of trade or the sources of crime, adding more
+of them does not help.</p>
+<aside class="box screen"><p class="boxtitle">On screen: voting to save a favorite</p>
+<p>Viewers of a reality show who vote to keep a contestant often are not
+choosing who performed best. They may be backing someone from their
+region or someone who reminds them of themselves, or punishing a rival.
+Producers know that all of these fill the phone lines. None is a mistake
+about a fact. They are different answers to the question of what a vote
+is for.</p>
+</aside>
+<h2 id="a-model-of-the-mostly-sensible-voter">A model of the mostly
+sensible voter</h2>
+<p>Economics often assumes that people pick the best option every time.
+Chapter 7 had a model in which they sometimes toss coins. A middle way,
+borrowed from physics, is to suppose that people pick better options
+<em>more often</em>, and more reliably when more is at stake.</p>
+<p>In physics, a system in contact with heat is found in a state of low
+energy more often than in a state of high energy, in a precise ratio
+described by Ludwig Boltzmann. Replace low energy with high value, and
+temperature with the voter’s carelessness, and you get a rule that is
+widely used in the study of choice. When carelessness is low the best
+option is chosen almost always. When it is high, choices are close to
+random.</p>
+<details class="box math"><summary>Math 10.2: the Boltzmann choice rule</summary>
+<p>Let option
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+be worth
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>u</mi><mi>j</mi></msub><annotation encoding="application/x-tex">u_j</annotation></semantics></math>
+to the chooser. Choose it with probability</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Pr</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><msup><mi>e</mi><mrow><mi>β</mi><msub><mi>u</mi><mi>j</mi></msub></mrow></msup><mrow><munder><mo>∑</mo><mi>k</mi></munder><msup><mi>e</mi><mrow><mi>β</mi><msub><mi>u</mi><mi>k</mi></msub></mrow></msup></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\Pr(j) = \frac{e^{\beta u_j}}{\sum_k e^{\beta u_k}}.
+</annotation></semantics></math></p>
+<p>The number
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\beta \ge 0</annotation></semantics></math>
+measures care, and plays the role of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">1/(k_B T)</annotation></semantics></math>
+in physics. With two options whose values differ by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>,
+the better is chosen with probability
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>β</mi><mi>d</mi></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">1/(1+e^{-\beta d})</annotation></semantics></math>:
+50 percent when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mi>d</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\beta d = 0</annotation></semantics></math>,
+62 percent at 0.5, 88 percent at 2 and 99 percent at 5.</p>
+<p>Economists call this the <em>logit</em> model, and Richard McKelvey
+and Thomas Palfrey used it to define a “quantal response equilibrium”
+for games among people who make mistakes. If care is higher when your
+choice is more likely to matter, then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math>
+falls as an electorate grows, and the voter drifts towards the coin
+toss, or towards whatever else moves her.</p>
+</details>
+<h2 id="betting-on-beliefs">Betting on beliefs</h2>
+<p>If talk is cheap, make it expensive. Hanson has proposed a form of
+government he calls <strong>futarchy</strong>: “vote on values, but bet
+beliefs”. Elected representatives would choose the goals and how to
+measure them. Markets would then predict which policy would best achieve
+them, and the policy the market favors would be adopted. People who bet
+on wrong claims would lose money, so they would have a reason to be
+careful that voters lack.</p>
+<p>The attraction is real, since it targets exactly the problem of
+costless error. So are the difficulties. Someone must define the
+measure, and everything left out of it is ignored. A rich player might
+move prices to get a policy, losing on the bet and gaining elsewhere.
+Markets predict what goes together more easily than what causes what.
+Futarchy has been tried only in small experiments, some of them in
+online organizations.</p>
+<aside class="box paradox"><p class="boxtitle">Paradox: sure of the principle, unsure of the facts</p>
+<p>Ask someone why they hold a policy view and they usually give facts.
+Show the facts to be wrong and the view often stays. Either the facts
+were never the reason, or other facts can always be found. A useful
+question before any argument: “What would change your mind?” If the
+honest answer is “nothing”, the discussion is about something other than
+the facts, which may be perfectly legitimate, and is worth knowing.</p>
+</aside>
+<aside class="box tool"><p class="boxtitle">Thinking tool: the alarm at &#39;surely&#39;</p>
+<p>The philosopher Daniel Dennett advised readers to hear a small alarm
+whenever an author writes “surely”. It often marks the spot where an
+argument is weakest, since the writer is asking you to agree without
+being shown. The same goes for “obviously” and “everyone knows”. Try it
+on this book.</p>
+</aside>
+<h2 id="what-we-assumed-9">What we assumed</h2>
+<ul>
+<li><strong>Motives can be separated.</strong> In a real person duty,
+loyalty, interest and habit are mixed.</li>
+<li><strong>Signaling explanations can be tested.</strong> Often they
+can be fitted to anything, which is a weakness.</li>
+<li><strong>The logit rule is a convenient description,</strong> not a
+discovery about brains.</li>
+<li><strong>The altruism argument assumes the voter has some idea which
+side is better for others.</strong></li>
+</ul>
+<h2 id="the-chapter-in-three-sentences-9">The chapter in three
+sentences</h2>
+<p>A single vote rarely decides, so what people do with it depends on
+duty, concern for others, loyalty and what it says about them. Cheap
+mistakes need not cancel, because they can be shared. Understanding a
+vote as partly an expression helps explain why more information alone
+often fails to move people.</p>
+<h2 id="sources-and-further-reading-9">Sources and further reading</h2>
+<ul>
+<li>A. Edlin, A. Gelman and N. Kaplan, “Voting as a Rational Choice,”
+<em>Rationality and Society</em> 19 (2007).</li>
+<li>G. Brennan and L. Lomasky, <em>Democracy and Decision</em>
+(1993).</li>
+<li>M. Spence, “Job Market Signaling,” <em>Quarterly Journal of
+Economics</em> 87 (1973).</li>
+<li>K. Simler and R. Hanson, <em>The Elephant in the Brain</em>
+(2018).</li>
+<li>D. M. Kahan and others, “Motivated Numeracy and Enlightened
+Self-Government,” <em>Behavioural Public Policy</em> 1 (2017).</li>
+<li>B. Caplan, <em>The Myth of the Rational Voter</em> (2007).</li>
+<li>R. D. McKelvey and T. R. Palfrey, “Quantal Response Equilibria for
+Normal Form Games,” <em>Games and Economic Behavior</em> 10 (1995).</li>
+<li>R. Hanson, “Shall We Vote on Values, But Bet Beliefs?”, <em>Journal
+of Political Philosophy</em> 21 (2013).</li>
+<li>D. C. Dennett, <em>Intuition Pumps and Other Tools for Thinking</em>
+(2013).</li>
+</ul>
+<h1 class="unnumbered" id="chapter-11-small-groups-big-stakes">Chapter
+11: Small Groups, Big Stakes</h1>
+<aside class="box try"><p class="boxtitle">Try this first</p>
+<p>Recall the last group project you were part of, at school or work.
+How many people were in it, and how many did most of the work? Then
+think of one with only two or three members. Was it different?</p>
+</aside>
+<p>Four people are each given 20 coins. Each may put any number into a
+common pot. Whatever goes in is increased by 60 percent and then divided
+equally among all four, including those who put in nothing.</p>
+<p>If everyone puts in all 20, the pot of 80 grows to 128 and each takes
+home 32. If nobody puts in anything, each keeps 20. Cooperation is
+clearly better for the group. But look at it from one seat. Each coin
+you put in becomes 1.6 coins, of which you get a quarter: 0.4 of a coin.
+You lose by giving, whatever the others do. If the other three give
+everything and you give nothing, you take home 44.</p>
+<p>This is the <strong>public goods game</strong>, and it is the
+skeleton of a great many political problems: clean air, honest
+officials, a vaccine campaign, an informed electorate. Each benefits
+everyone, including those who did nothing to secure it.</p>
+<h2 id="the-logic-of-collective-action">The logic of collective
+action</h2>
+<p>In 1965 the economist Mancur Olson drew out the consequence. It is
+often assumed that a group with a shared interest will act to advance
+it. Olson argued that this gets things backwards for large groups. The
+larger the group, the smaller each member’s share of the gain, and the
+less any one member’s effort matters. So each has reason to wait for
+others.</p>
+<p>A small group with a concentrated interest does not have this problem
+to the same degree. Each member gains a lot, can see whether the others
+are helping and will be noticed if she is not.</p>
+<p>Consider a protection from imports that raises the price of a food.
+It may be worth a fortune to a few hundred producers, and cost each of
+hundreds of millions of consumers a little each year. The producers
+organize, hire experts and remember how legislators voted. No consumer
+finds it worth an afternoon. The rule passes and stays, though the
+losers vastly outnumber the winners and may lose more in total.</p>
+<aside class="box paradox"><p class="boxtitle">Paradox: the lobby beats the public</p>
+<p>In a democracy the majority should have the advantage. Yet on many
+narrow questions, being few is a strength. The arithmetic of Chapter 1
+and the incentives of this one combine: in a large group your effort is
+unlikely to be decisive, and the reward would be shared with everyone
+who stayed home.</p>
+</aside>
+<h2 id="why-anything-gets-done">Why anything gets done</h2>
+<p>If Olson’s logic were the whole story, there would be no trade
+unions, no voluntary associations and no one-person campaigns that
+succeed. People cooperate more than pure self-interest predicts.</p>
+<p>In laboratory versions of the game above, people typically begin by
+putting in something like half. Over repeated rounds contributions fall,
+as those who gave feel exploited. Ernst Fehr and Simon Gächter then let
+players pay a cost to reduce the earnings of free riders. Many did, even
+against strangers they would not meet again, and contributions rose and
+stayed high.</p>
+<p>Elinor Ostrom, a political scientist who won the Nobel prize in
+economics, studied communities that had managed shared fisheries,
+forests and irrigation systems for generations without either a central
+ruler or private ownership. The successful ones tended to have clear
+membership, rules suited to local conditions, members who could monitor
+one another, penalties that started small and a say for those affected
+in changing the rules. Every one of these makes a large anonymous group
+behave more like a small one.</p>
+<p>Olson himself noted the main remedy: <strong>selective
+incentives</strong>, benefits or penalties that fall only on those who
+do or don’t contribute, such as a professional association’s insurance
+for members.</p>
+<details class="box math"><summary>Math 11.1: the public goods game</summary>
+<p>Each of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+players has
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>
+coins and contributes
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>g</mi><mi>i</mi></msub><annotation encoding="application/x-tex">g_i</annotation></semantics></math>.
+The pot is multiplied by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>,
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>&lt;</mo><mi>m</mi><mo>&lt;</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">1 &lt; m &lt; n</annotation></semantics></math>,
+and shared equally. Player
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>
+receives</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>π</mi><mi>i</mi></msub><mo>=</mo><mi>e</mi><mo>−</mo><msub><mi>g</mi><mi>i</mi></msub><mo>+</mo><mfrac><mi>m</mi><mi>n</mi></mfrac><munder><mo>∑</mo><mi>j</mi></munder><msub><mi>g</mi><mi>j</mi></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\pi_i = e - g_i + \frac{m}{n}\sum_j g_j.
+</annotation></semantics></math></p>
+<p>Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∂</mi><msub><mi>π</mi><mi>i</mi></msub><mi>/</mi><mi>∂</mi><msub><mi>g</mi><mi>i</mi></msub><mo>=</mo><mi>m</mi><mi>/</mi><mi>n</mi><mo>−</mo><mn>1</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\partial \pi_i/\partial g_i = m/n - 1 &lt; 0</annotation></semantics></math>,
+giving nothing is best whatever others do. Since the group total is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mi>e</mi><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>m</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><msub><mo>∑</mo><mi>j</mi></msub><msub><mi>g</mi><mi>j</mi></msub></mrow><annotation encoding="application/x-tex">ne + (m-1)\sum_j g_j</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">m &gt; 1</annotation></semantics></math>,
+everyone giving
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>
+is best for the group. The private return per coin,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mi>/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">m/n</annotation></semantics></math>,
+shrinks as the group grows while the social return
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+stays the same. That is Olson’s argument in one fraction.</p>
+</details>
+<h2 id="whom-must-a-ruler-keep-happy">Whom must a ruler keep happy?</h2>
+<p>Small numbers matter at the top too. No ruler rules alone. Bruce
+Bueno de Mesquita and colleagues, in what they call <strong>selectorate
+theory</strong>, ask how large a group a leader must satisfy to stay in
+power.</p>
+<p>If the group is small, such as a few generals and financiers, the
+cheapest way to keep them loyal is private rewards: contracts, land,
+offices. There is little reason to spend on things everyone shares. If
+the group is large, such as a majority of voters, private payments to
+each become impossibly expensive, and it pays to provide public goods:
+roads, schools, order. On this account democracies often govern better
+not because their leaders are better but because their leaders must
+please more people.</p>
+<p>The theory is a sharp simplification, and critics have disputed how
+well the data support it. But it is a useful lens.</p>
+<aside class="box screen"><p class="boxtitle">On screen: paying the sellswords</p>
+<p><em>Game of Thrones</em> returns again and again to who is owed what:
+the crown’s debts, the lords whose armies can be withdrawn, the guards
+who can be bought. A king with the title and without the coalition does
+not last. The same question can be asked of any government: which people
+could end it by withdrawing support, and what are they receiving?</p>
+</aside>
+<h2 id="auctions-making-honesty-pay">Auctions: making honesty pay</h2>
+<p>Here is a different problem of small numbers and hidden information.
+A public body wants to give something, a license or a piece of radio
+spectrum, to whoever values it most. Each bidder knows her own value and
+has reason to hide it.</p>
+<p>William Vickrey showed in 1961 that a simple change helps. Ask for
+sealed bids, give the item to the highest bidder and charge the
+<strong>second-highest</strong> bid. Now the best thing you can do is
+bid exactly what the item is worth to you. Your bid decides only whether
+you win, not what you pay.</p>
+<details class="box math"><summary>Math 11.2: why bidding your value is best</summary>
+<p>Let the item be worth
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+to you, and let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+be the highest bid among the others. You win if your bid exceeds
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>,
+and then gain
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>−</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">v - m</annotation></semantics></math>.
+This gain is positive exactly when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>&gt;</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">v &gt; m</annotation></semantics></math>.
+Bidding
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+makes you win in exactly those cases.</p>
+<p>Bidding more than
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+changes the result only when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+lies between
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+and your bid, and then you pay more than the item is worth to you.
+Bidding less changes the result only when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+lies between your bid and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>,
+and then you miss a gain. So neither ever helps.</p>
+<p>The <strong>Vickrey-Clarke-Groves</strong> method extends the idea to
+many items and public decisions: each participant pays the loss that her
+presence imposes on the others.</p>
+</details>
+<p>This escapes the Gibbard-Satterthwaite theorem of Chapter 4 because
+money is involved and because it assumes that each person’s value can be
+expressed in money. That is a strong assumption, and it favors those who
+have more of it.</p>
+<p>Auctions also meet Olson. A group of bidders who agree in advance to
+hold back can defeat the design. Small numbers make that easier.</p>
+<h2 id="buying-more-than-one-vote-at-a-rising-price">Buying more than
+one vote, at a rising price</h2>
+<p>Ordinary voting counts heads and ignores how much each person cares.
+A proposal called <strong>quadratic voting</strong>, developed by Glen
+Weyl and Steven Lalley, lets people buy extra votes on a question, but
+at a rising price: one vote costs 1 credit, two cost 4, three cost
+9.</p>
+<p>Someone who cares a great deal can cast more votes, but each
+additional one is dearer than the last. Under idealized assumptions,
+people end up buying votes in proportion to how much the outcome matters
+to them. Some legislatures and organizations have experimented with
+versions that use tokens instead of money, so that everyone starts with
+the same budget.</p>
+<p>The weak points are familiar. A group that splits its support across
+many members pays less per vote, so collusion and fake identities are
+profitable. If real money is used, wealth counts. The idealized results
+assume people act independently.</p>
+<aside class="box tool"><p class="boxtitle">Thinking tool: who bears it, and who would notice?</p>
+<p>For any rule, ask who gains a lot each and who loses a little each.
+Then ask which of them will know how their representative voted. That
+predicts more about its survival than the total gains and losses do.</p>
+</aside>
+<h2 id="the-india-test-1">The India test</h2>
+<p>India has both sides of Olson’s logic in plain view. Farmer
+organizations, traders’ bodies and caste associations show that very
+large numbers can organize when they share identity, local networks and
+something specific to win or lose, as the long farmers’ protest of 2020
+and 2021 against three farm laws did, ending with their repeal. Diffuse
+interests, such as clean air in northern cities, affect far more people
+and have been harder to organize.</p>
+<p>Size alone does not decide. What matters is whether a large group can
+be built from small ones in which people see one another act.</p>
+<h2 id="what-we-assumed-10">What we assumed</h2>
+<ul>
+<li><strong>People weigh their own gain.</strong> They also act from
+duty, anger and solidarity.</li>
+<li><strong>Contributions add up simply.</strong> Some goods need a
+threshold, where one more person can be decisive.</li>
+<li><strong>Mechanisms assume no collusion and honest
+identities.</strong></li>
+<li><strong>Money measures how much people care.</strong> It also
+measures how much they have.</li>
+</ul>
+<h2 id="the-chapter-in-three-sentences-10">The chapter in three
+sentences</h2>
+<p>In large groups each member has little reason to contribute to a
+shared good, which gives small, concentrated interests an advantage.
+Cooperation survives where people can see, reward and sanction one
+another. Clever mechanisms can draw out what people value, under
+assumptions that real politics often breaks.</p>
+<h2 id="sources-and-further-reading-10">Sources and further reading</h2>
+<ul>
+<li>M. Olson, <em>The Logic of Collective Action</em> (1965).</li>
+<li>E. Fehr and S. Gächter, “Cooperation and Punishment in Public Goods
+Experiments,” <em>American Economic Review</em> 90 (2000).</li>
+<li>E. Ostrom, <em>Governing the Commons</em> (1990).</li>
+<li>B. Bueno de Mesquita, A. Smith, R. M. Siverson and J. D. Morrow,
+<em>The Logic of Political Survival</em> (2003).</li>
+<li>W. Vickrey, “Counterspeculation, Auctions, and Competitive Sealed
+Tenders,” <em>Journal of Finance</em> 16 (1961).</li>
+<li>S. P. Lalley and E. G. Weyl, “Quadratic Voting: How Mechanism Design
+Can Radicalize Democracy,” <em>AEA Papers and Proceedings</em> 108
+(2018).</li>
 </ul>
 <script>
 (()=>{
