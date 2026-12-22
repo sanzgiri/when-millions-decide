@@ -54,7 +54,7 @@ nav#TOC{font-family:system-ui,sans-serif;font-size:.92em;border-block:1px solid 
 <body>
 <header id="title-block-header">
 <h1 class="title">When Millions Decide</h1>
-<p class="subtitle">Introduction, Chapters 1 to 4 and 6 (draft)</p>
+<p class="subtitle">Introduction and Chapters 1 to 6 (draft)</p>
 </header>
 <nav id="TOC" role="doc-toc">
 <ul>
@@ -68,6 +68,8 @@ Are Wise</a></li>
 and Lotteries</a></li>
 <li><a href="#chapter-4-no-perfect-voting-system" id="toc-chapter-4-no-perfect-voting-system">Chapter 4: No Perfect Voting
 System</a></li>
+<li><a href="#chapter-5-sharing-out-power" id="toc-chapter-5-sharing-out-power">Chapter 5: Sharing Out
+Power</a></li>
 <li><a href="#chapter-6-tipping-points-and-common-knowledge" id="toc-chapter-6-tipping-points-and-common-knowledge">Chapter 6:
 Tipping Points and Common Knowledge</a></li>
 </ul>
@@ -1391,9 +1393,9 @@ candidates.</p>
 judged?</h2>
 <p>A forecaster says a candidate has a 30 percent chance, and the
 candidate wins. Was the forecast wrong? Not necessarily. Things with a
-30 percent chance happen often. Nate Silver’s model gave Donald Trump
-roughly that chance on the eve of the 2016 election, far higher than
-many others did.</p>
+30 percent chance happen often. Nate Silver’s model gave Donald Trump a
+29 percent chance on the eve of the 2016 election, far higher than many
+others did.</p>
 <p>One forecast cannot be checked. Many can. A forecaster is <em>well
 calibrated</em> if, of all the things she calls 30 percent likely, about
 30 percent happen. Weather forecasters get this practice daily. Election
@@ -1432,12 +1434,13 @@ would break it. Who did not answer? What happened after the data were
 collected? Would all the sources be fooled in the same way?</p>
 </aside>
 <aside class="box paradox"><p class="boxtitle">Paradox: Simpson&#39;s</p>
-<p>In 1973 the overall admission rate for graduate study at the
-University of California, Berkeley, was noticeably higher for men than
-for women. Looking department by department, the gap largely disappeared
-or reversed. Women had applied more often to departments that rejected
-most applicants. A trend in the total can run opposite to the trend in
-every part, so always ask how a total was assembled.</p>
+<p>For the autumn of 1973, about 44 percent of men and 35 percent of
+women who applied for graduate study at the University of California,
+Berkeley, were admitted. Looking department by department, the gap
+largely disappeared or reversed. Women had applied more often to
+departments that rejected most applicants. A trend in the total can run
+opposite to the trend in every part, so always ask how a total was
+assembled.</p>
 </aside>
 <h2 id="choosing-by-lot">Choosing by lot</h2>
 <p>If a random sample can tell us what a nation thinks, could one decide
@@ -1496,7 +1499,7 @@ Opinion Quarterly</em> 52 (1988).</li>
 <li>N. N. Taleb, “Election Predictions as Martingales: An Arbitrage
 Approach,” <em>Quantitative Finance</em> 18 (2018).</li>
 <li>A. Clayton, “Election Predictions as Martingales: A Response,”
-arXiv:1907.01576.</li>
+<em>Quantitative Finance</em> 19 (2019).</li>
 <li>P. J. Bickel, E. A. Hammel and J. W. O’Connell, “Sex Bias in
 Graduate Admissions: Data from Berkeley,” <em>Science</em> 187
 (1975).</li>
@@ -2136,6 +2139,8 @@ Theorem,” <em>Economic Theory</em> 26 (2005).</li>
 <em>Econometrica</em> 41 (1973).</li>
 <li>M. Satterthwaite, “Strategy-proofness and Arrow’s Conditions,”
 <em>Journal of Economic Theory</em> 10 (1975).</li>
+<li>D. Black, <em>The Theory of Committees and Elections</em> (1958),
+the source of the Borda remark.</li>
 <li>D. Black, “On the Rationale of Group Decision-making,” <em>Journal
 of Political Economy</em> 56 (1948).</li>
 <li>A. Graham-Squire and D. McCune, “A Mathematical Analysis of the 2022
@@ -2144,6 +2149,402 @@ Alaska Special Election for US House,” arXiv:2209.04764.</li>
 Philosophy</em>.</li>
 <li>V. Conitzer and others, “Social Choice Should Guide AI Alignment in
 Dealing with Diverse Human Feedback” (2024).</li>
+</ul>
+<h1 class="unnumbered" id="chapter-5-sharing-out-power">Chapter 5:
+Sharing Out Power</h1>
+<aside class="box try"><p class="boxtitle">Try this first</p>
+<p>Three flats share a building. Six people live in the first, six in
+the second and two in the third. You have 10 seats on the residents’
+committee to share among the flats in proportion to the people in them.
+Work it out. Then suppose the committee grows to 11 seats, with nobody
+moving in or out. Share the seats again, and watch the third flat.</p>
+</aside>
+<p>In Frank Herbert’s <em>Dune</em>, the great noble houses sit in an
+assembly called the Landsraad, which is a counterweight to the Emperor.
+However such a body is arranged, someone has to decide who gets how many
+voices. Is it one house, one vote? Votes by wealth? By population? Each
+answer moves power somewhere else, before anyone has voted on
+anything.</p>
+<p>Real democracies face the same choice. A national parliament is
+rarely filled by one nationwide count. Voters are grouped into states or
+districts, and each group gets some number of seats. This chapter asks
+three questions about that grouping. How many seats should each group
+get? How much weight should each group’s representatives carry? And
+where should the lines go?</p>
+<h2 id="seats-come-in-whole-numbers">Seats come in whole numbers</h2>
+<p>The first question sounds like arithmetic. If a state has 8 percent
+of the people, give it 8 percent of the seats. The trouble is that 8
+percent of 543 is 43.44, and nobody can send 0.44 of a member to
+parliament.</p>
+<p>The obvious method is to give each state the whole-number part of its
+share, then hand the seats left over to the states with the largest
+fractions. Alexander Hamilton proposed it for the United States. It is
+easy to explain and it sounds fair.</p>
+<p>Now try it on the three flats. With 10 seats, the exact shares are
+4.29, 4.29 and 1.43. The whole parts give 4, 4 and 1, and the one
+remaining seat goes to the largest fraction, the third flat’s 0.43. The
+result is <strong>4, 4, 2</strong>.</p>
+<p>With 11 seats, the exact shares are 4.71, 4.71 and 1.57. The whole
+parts again give 4, 4 and 1. Two seats remain, and this time the two
+larger flats have the biggest fractions. The result is <strong>5, 5,
+1</strong>.</p>
+<p>The committee grew, nobody moved, and the third flat lost a seat.</p>
+<p>This is not a trick of small numbers. In 1880, officials working out
+the seats for the US House of Representatives found that Alabama would
+get 8 seats in a House of 299 but only 7 in a House of 300. It became
+known as the <strong>Alabama paradox</strong>, and it helped to end the
+use of Hamilton’s method. Since 1941 the United States has used a
+different rule, named after Edward Huntington and Joseph Hill, which
+cannot produce this particular paradox.</p>
+<p>It can produce others. In the 1970s and 1980s the mathematicians
+Michel Balinski and Peyton Young showed that no method can have
+everything. A method that never lets a state lose seats merely because
+of how the whole system changes, in the way their theorem makes precise,
+will sometimes give a state a number that is not even its exact share
+rounded up or down. As with voting rules in Chapter 4, one must choose
+which oddity to accept.</p>
+<details class="box math"><summary>Math 5.1: two ways to round</summary>
+<p>Let state
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>
+have population
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>i</mi></msub><annotation encoding="application/x-tex">p_i</annotation></semantics></math>,
+let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math>
+be the number of seats and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>
+the total population. The <em>quota</em> is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mi>i</mi></msub><mo>=</mo><mi>S</mi><msub><mi>p</mi><mi>i</mi></msub><mi>/</mi><mi>P</mi></mrow><annotation encoding="application/x-tex">q_i = S p_i / P</annotation></semantics></math>.</p>
+<p><strong>Hamilton’s method</strong> gives each state
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⌊</mo><msub><mi>q</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">⌋</mo></mrow><annotation encoding="application/x-tex">\lfloor q_i \rfloor</annotation></semantics></math>
+seats, then gives the rest, one each, to the largest remainders
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mi>i</mi></msub><mo>−</mo><mo stretchy="false" form="prefix">⌊</mo><msub><mi>q</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">⌋</mo></mrow><annotation encoding="application/x-tex">q_i - \lfloor q_i \rfloor</annotation></semantics></math>.</p>
+<p><strong>Divisor methods</strong> hand out seats one at a time. A
+state that already has
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>
+seats gets the next one if it has the largest value of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>i</mi></msub><mi>/</mi><mi>d</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">p_i / d(a)</annotation></semantics></math>.
+Different choices of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>
+give different methods. Jefferson used
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>a</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">d(a) = a+1</annotation></semantics></math>,
+Webster
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>a</mi><mo>+</mo><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">d(a) = a + \tfrac12</annotation></semantics></math>,
+and Huntington and Hill use the geometric mean</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msqrt><mrow><mi>a</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow></msqrt><mi>.</mi></mrow><annotation encoding="application/x-tex">
+d(a) = \sqrt{a(a+1)}.
+</annotation></semantics></math></p>
+<p>(Under Huntington-Hill every state starts with one seat.) Because a
+divisor method only ever adds seats as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math>
+grows, no state can lose one when the house gets bigger. For the three
+flats it gives 4, 4, 2 with 10 seats and 5, 4, 2 with 11. (With 11 seats
+the two equal flats tie for the fifth seat, and a tie-break
+decides.)</p>
+<p><strong>The Balinski-Young theorem</strong> says that no
+apportionment method can both always stay within “quota rounded up or
+down” and be free of the <em>population paradox</em>, in which a state
+that grows faster than another loses a seat to it.</p>
+</details>
+<h2 id="the-india-test-how-many-people-per-seat">The India test: how
+many people per seat?</h2>
+<p>For half a century India did not reshare its Lok Sabha seats among
+the states. The division was frozen in the 1970s, using the 1971 census,
+partly so that states which slowed their population growth would not be
+punished for it. Populations did not stay still. Using the 2011 census,
+one seat stood for very different numbers of people.</p>
+<table>
+<thead>
+<tr class="header">
+<th>State</th>
+<th>Population, 2011</th>
+<th>Lok Sabha seats</th>
+<th>People per seat</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Bihar</td>
+<td>104 million</td>
+<td>40</td>
+<td>2.6 million</td>
+</tr>
+<tr class="even">
+<td>Uttar Pradesh</td>
+<td>200 million</td>
+<td>80</td>
+<td>2.5 million</td>
+</tr>
+<tr class="odd">
+<td>Tamil Nadu</td>
+<td>72 million</td>
+<td>39</td>
+<td>1.8 million</td>
+</tr>
+<tr class="even">
+<td>Kerala</td>
+<td>33 million</td>
+<td>20</td>
+<td>1.7 million</td>
+</tr>
+</tbody>
+</table>
+<p>A voter in Kerala carried about half as much again as a voter in
+Bihar, on this simple measure.</p>
+<p>Sharing seats afresh by current population would move seats towards
+the faster-growing north. In December 2026 Parliament passed, and the
+President signed, a constitutional amendment that raises the maximum
+size of the Lok Sabha to 850. The government’s stated plan is to give
+every state about 50 percent more seats, so that each keeps its present
+share. A Delimitation Commission is to draw the new constituencies. The
+details were new as this was written and should be checked.</p>
+<p>The arithmetic of a uniform increase is simple. If every number in
+the third column is multiplied by 1.5, every number in the fourth is
+divided by 1.5, and the <em>ratios</em> between states are unchanged.
+That is what the plan is designed to do. Whether shares should follow
+today’s population or be protected for states that limited their growth
+is not a mathematical question. It is a disagreement about what
+representation is for. Mathematics can say exactly what each choice
+does.</p>
+<h2 id="weighing-a-states-vote">Weighing a state’s vote</h2>
+<p>Now the second question. Suppose states send one representative each
+to a council, and the representative casts the state’s votes as a single
+block. How heavy should each block be?</p>
+<p>“In proportion to population” seems obvious. In 1946 the British
+mathematician Lionel Penrose argued that it is wrong, if the aim is to
+give every <em>citizen</em> the same chance of affecting the
+outcome.</p>
+<p>A citizen affects the council in two steps. First her vote must
+decide how her state goes. Then her state’s block must decide the
+council. Chapter 1 gives the first step. If everyone else votes like the
+toss of a coin, the chance of an exact tie among them falls like one
+over the square root of their number. In a state with four times as many
+people, each voter is half as likely to be decisive, not a quarter. To
+make up for this, the state needs twice the weight, not four times.
+Weight should follow the <strong>square root</strong> of population.</p>
+<p>This idea has been proposed for voting in the Council of the European
+Union. It is a fine piece of reasoning, and it depends entirely on the
+coin. Chapter 2 showed what happens when voters share influences:
+results do not bunch around an even split as tightly as coin tosses
+would. Andrew Gelman, Jonathan Katz and Joseph Bafumi checked a large
+collection of real elections and found that closeness did not fall off
+with size in the way the square-root law requires. The theorem is
+correct. Its assumption about voters largely is not.</p>
+<details class="box math"><summary>Math 5.2: Penrose&#39;s square-root law</summary>
+<p>Let a state have
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">N+1</annotation></semantics></math>
+voters,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+even, each of the others choosing either side with probability
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><annotation encoding="application/x-tex">\tfrac12</annotation></semantics></math>
+independently. A voter is decisive if the other
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+split exactly:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Pr</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtext mathvariant="normal">decisive</mtext><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mfrac linethickness="0"><mi>N</mi><mrow><mi>N</mi><mi>/</mi><mn>2</mn></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><msup><mn>2</mn><mrow><mo>−</mo><mi>N</mi></mrow></msup><mo>≈</mo><msqrt><mfrac><mn>2</mn><mrow><mi>π</mi><mi>N</mi></mrow></mfrac></msqrt><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\Pr(\text{decisive}) = \binom{N}{N/2} 2^{-N} \approx \sqrt{\frac{2}{\pi N}}.
+</annotation></semantics></math></p>
+<p>For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">N = 100</annotation></semantics></math>
+this is about 0.080, for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">10{,}000</annotation></semantics></math>
+about 0.0080, and for a million about 0.0008. A hundred times the
+voters, a tenth of the influence each.</p>
+<p>If the state’s block then has a chance of deciding the council
+roughly proportional to its weight
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math>,
+a citizen’s overall influence is proportional to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mi>/</mi><msqrt><mi>N</mi></msqrt></mrow><annotation encoding="application/x-tex">w/\sqrt N</annotation></semantics></math>.
+It is equal everywhere when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>∝</mo><msqrt><mi>N</mi></msqrt></mrow><annotation encoding="application/x-tex">w \propto \sqrt N</annotation></semantics></math>.
+The step “power is proportional to weight” is itself an approximation
+that works when there are many states and none dominates.</p>
+</details>
+<p>The United States Electoral College mixes the two questions. Each
+state gets as many electors as it has members of Congress: its House
+seats, which follow population, plus two for its senators, which do not.
+With 3 more for Washington, DC, the total is 538. The two extra electors
+favor small states: after the 2020 census, Wyoming had one elector for
+about 190,000 residents and California one for about 730,000. But almost
+every state gives all its electors to whoever wins it, and a large block
+is worth fighting for, which can favor voters in large states that are
+closely contested. Whose vote counts most depends on what you mean by
+“counts”, and on which states happen to be close.</p>
+<h2 id="drawing-the-lines">Drawing the lines</h2>
+<p>The third question is where district boundaries go. Here the same
+voters can produce very different parliaments.</p>
+<p>Take 50 voters, 30 of whom support Blue and 20 Red, and divide them
+into 5 districts of 10.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>How the lines are drawn</th>
+<th>Voters in each district (Blue, Red)</th>
+<th>Seats: Blue, Red</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Spread evenly</td>
+<td>(6,4) (6,4) (6,4) (6,4) (6,4)</td>
+<td>5, 0</td>
+</tr>
+<tr class="even">
+<td>Matching the totals</td>
+<td>(10,0) (10,0) (10,0) (0,10) (0,10)</td>
+<td>3, 2</td>
+</tr>
+<tr class="odd">
+<td>Designed by Red</td>
+<td>(4,6) (4,6) (4,6) (9,1) (9,1)</td>
+<td>2, 3</td>
+</tr>
+</tbody>
+</table>
+<p>With 40 percent of the vote, Red can end up with nothing, or with a
+majority of the seats. The method in the last row is to <em>pack</em>
+the other side’s voters into a few districts, which they win by
+wastefully large margins, and <em>crack</em> the rest across districts
+that they narrowly lose. Drawing lines for advantage in this way is
+called <strong>gerrymandering</strong>, after an 1812 Massachusetts
+district approved by Governor Elbridge Gerry whose shape was mocked as a
+salamander.</p>
+<p>In 2012, Democrats won more than half of the votes for Congress in
+North Carolina and 4 of its 13 seats.</p>
+<p>That sounds damning, but it is not enough by itself. Winner-take-all
+districts do not promise proportional results. A party whose voters are
+concentrated in cities may win few seats under perfectly innocent lines.
+The fair question is different: <strong>compared with what?</strong></p>
+<h2 id="a-physicists-answer-look-at-all-the-maps">A physicist’s answer:
+look at all the maps</h2>
+<p>In 1953 a group of scientists at Los Alamos, led on paper by Nicholas
+Metropolis, faced a problem about particles. There were far too many
+possible arrangements to examine. Their solution was to wander among
+them at random: start somewhere, make a small random change, decide by a
+simple rule whether to keep it, and repeat millions of times. The
+arrangements visited form a representative sample of all of them. This
+is <strong>Markov chain Monte Carlo</strong>, and it is now among the
+most used tools in science.</p>
+<p>District maps have the same difficulty. The number of ways to divide
+a state is astronomically large. So start with one legal map. Move a few
+precincts from one district to a neighbor, keeping each district
+connected and close to equal in population. Repeat many times. The
+result is a large collection of maps drawn without looking at how anyone
+votes. Apply a real election’s votes to each and count the seats.</p>
+<p>Now there is something to compare with. If 99 percent of the maps
+give a party 6 or 7 seats and the enacted map gives it 10, the enacted
+map is an outlier. Geography alone does not explain it.</p>
+<p>Try it below. The voters stay where they are. Only the lines
+move.</p>
+<div class="sim" id="sim-maps"><p class="boxtitle">Simulation: same voters, different maps</p>
+<p class="key">100 neighborhoods, 10 districts of 10. Blue supporters (filled) are clustered in one corner. Black lines are district boundaries.</p>
+<label>Share of neighborhoods that vote Blue <output></output><input type="range" id="mp-v" min="30" max="60" value="45" data-unit="%"></label>
+<label>How clustered Blue voters are <output></output><input type="range" id="mp-c" min="0" max="10" value="5"></label>
+<p><button type="button" id="mp-go">Redraw the lines at random</button> <button type="button" id="mp-all">Try 1,000 maps</button></p>
+<canvas width="300" height="300" style="max-width:300px" role="img" aria-label="A ten by ten grid of neighborhoods divided into ten districts"></canvas>
+<p class="result" id="mp-out" aria-live="polite"></p>
+<svg viewBox="0 0 360 170" role="img" aria-label="Histogram of the number of districts won by Blue across many random maps"></svg></div>
+
+<p>Teams including Jonathan Mattingly’s at Duke University and Moon
+Duchin’s in Massachusetts have brought this kind of analysis into court.
+In 2019 the US Supreme Court ruled, in <em>Rucho v. Common Cause</em>,
+that partisan gerrymandering is not a question federal courts can
+decide. State courts have gone on using such evidence.</p>
+<details class="box math"><summary>Math 5.3: sampling maps</summary>
+<p>The maps are the <em>states</em> of a Markov chain, and each step
+depends only on the current map. If the rule for proposing and accepting
+changes satisfies <em>detailed balance</em>,</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>→</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>π</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>B</mi><mo>→</mo><mi>A</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">
+\pi(A)\,P(A\to B) = \pi(B)\,P(B\to A),
+</annotation></semantics></math></p>
+<p>and the chain can reach every legal map, then in the long run it
+visits each map
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+with frequency
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\pi(A)</annotation></semantics></math>.
+Metropolis’s rule for achieving this with a symmetric proposal is to
+accept a move from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>
+with probability
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>min</mo><mo minsize="1.2" maxsize="1.2" stretchy="false" form="prefix">(</mo><mn>1</mn><mo>,</mo><mspace width="0.222em"></mspace><mi>π</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mi>π</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo minsize="1.2" maxsize="1.2" stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\min\bigl(1,\ \pi(B)/\pi(A)\bigr)</annotation></semantics></math>.</p>
+<p>Two cautions. First,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>π</mi><annotation encoding="application/x-tex">\pi</annotation></semantics></math>
+has to be chosen. “All legal maps equally likely” and “more compact maps
+more likely” are different baselines. Second, a chain may take far
+longer than the computer is run to explore everything. Checking this is
+hard, and it is where much of the technical argument lies.</p>
+</details>
+<p>The method tells you whether a map is unusual among maps built by
+stated rules. It does not tell you what anyone intended, or whether the
+rules are the right ones. Should a map keep communities together?
+Protect a minority’s chance of electing someone? Aim for proportional
+results? Those choices define the collection being sampled, and they are
+political.</p>
+<aside class="box paradox"><p class="boxtitle">Paradox: the majority of a majority</p>
+<p>A group can lose while winning most of the votes. With 5 districts of
+10 voters, a side needs 6 votes in each of 3 districts: 18 votes out of
+50, or 36 percent. Add a second layer, as when districts elect delegates
+who then vote in an assembly, and the share needed can fall further.
+Each layer of “winner takes all” allows the minority to be smaller.</p>
+</aside>
+<aside class="box tool"><p class="boxtitle">Thinking tool: compared with what?</p>
+<p>A lopsided number is not yet evidence of foul play. Ask what a fair
+process would usually produce, and how far this result is from that. The
+same question applies to a suspicious exam score, a cluster of illnesses
+or a run of luck at cards.</p>
+</aside>
+<aside class="box frontier"><p class="boxtitle">Frontier: lines drawn by machine (speculative)</p>
+<p>If computers can generate millions of maps, they could also choose
+one: the most compact, or the one closest to the middle of the
+collection. This removes one kind of discretion and creates another.
+Someone still writes the objective, and a party with a fast computer can
+search the same space for the map that helps it most.</p>
+</aside>
+<h2 id="what-we-assumed-4">What we assumed</h2>
+<ul>
+<li><strong>Population is what should be represented.</strong> Citizens,
+eligible voters or actual voters would give different numbers.</li>
+<li><strong>The square-root law assumes independent, evenly divided
+voters.</strong> Real elections show they are not.</li>
+<li><strong>The district examples let voters be placed
+anywhere.</strong> Geography limits what a mapmaker can do.</li>
+<li><strong>A sample of maps is only as neutral as the rules used to
+build it.</strong></li>
+<li><strong>Representation is by territory.</strong> Proportional
+systems, which share seats by party vote, avoid much of the line-drawing
+problem and raise others, such as who chooses the candidates.</li>
+</ul>
+<h2 id="the-chapter-in-three-sentences-4">The chapter in three
+sentences</h2>
+<p>Turning populations into whole seats cannot be done without some
+oddity, and the choice of rule matters. How much a single vote counts
+depends on how votes are grouped and on how voters actually behave.
+Sampling many possible maps gives a way to say whether a particular one
+is unusual, though not whether it is just.</p>
+<h2 id="sources-and-further-reading-4">Sources and further reading</h2>
+<ul>
+<li>M. L. Balinski and H. P. Young, <em>Fair Representation: Meeting the
+Ideal of One Man, One Vote</em> (1982).</li>
+<li>L. S. Penrose, “The Elementary Statistics of Majority Voting,”
+<em>Journal of the Royal Statistical Society</em> 109 (1946).</li>
+<li>A. Gelman, J. N. Katz and J. Bafumi, “Standard Voting Power Indexes
+Do Not Work,” <em>British Journal of Political Science</em> 34
+(2004).</li>
+<li>N. Metropolis and others, “Equation of State Calculations by Fast
+Computing Machines,” <em>Journal of Chemical Physics</em> 21
+(1953).</li>
+<li>G. Herschlag and others, “Quantifying Gerrymandering in North
+Carolina,” <em>Statistics and Public Policy</em> 7 (2020).</li>
+<li>M. Duchin and others, reports of the Metric Geometry and
+Gerrymandering Group.</li>
+<li><em>Rucho v. Common Cause</em>, US Supreme Court (2019).</li>
+<li>Government of India, Constitution (107th Amendment) Act, 2026, and
+Delimitation Act, 2026.</li>
 </ul>
 <h1 class="unnumbered" id="chapter-6-tipping-points-and-common-knowledge">Chapter 6: Tipping
 Points and Common Knowledge</h1>
@@ -2528,7 +2929,7 @@ is true, a modest number of convincing fakes could in principle start a
 cascade. How large this effect is in practice is an open research
 question.</p>
 </aside>
-<h2 id="what-we-assumed-4">What we assumed</h2>
+<h2 id="what-we-assumed-5">What we assumed</h2>
 <ul>
 <li><strong>People respond to what others do.</strong> Many also act on
 conviction alone, or against the crowd.</li>
@@ -2542,14 +2943,14 @@ do.</li>
 <li><strong>Experimental numbers are local.</strong> A tipping fraction
 measured in a naming game is not a constant of nature.</li>
 </ul>
-<h2 id="the-chapter-in-three-sentences-4">The chapter in three
+<h2 id="the-chapter-in-three-sentences-5">The chapter in three
 sentences</h2>
 <p>Simple local rules can produce collective behavior, such as a wave,
 that no individual plans or controls. Where people act only if others
 do, the spread of thresholds and what is commonly known can matter more
 than average opinion. Sudden change is therefore natural, but hard to
 predict.</p>
-<h2 id="sources-and-further-reading-4">Sources and further reading</h2>
+<h2 id="sources-and-further-reading-5">Sources and further reading</h2>
 <ul>
 <li>I. Farkas, D. Helbing and T. Vicsek, “Mexican Waves in an Excitable
 Medium,” <em>Nature</em> 419 (2002).</li>
@@ -2712,6 +3113,35 @@ if($('sim-poll')){
   const mean=v.reduce((a,x)=>a+x,0)/v.length,wrong=v.filter(x=>x>0.5).length/5;
   $('po-out').textContent=`The average poll says ${(100*mean).toFixed(1)}%. ${Math.round(wrong)}% of polls put A ahead, although A is behind.`};
  ['po-n','po-b'].forEach(i=>$(i).addEventListener('input',run));$('po-go').addEventListener('click',run);run();
+}
+
+/* district maps: random walk over plans by swapping boundary cells */
+if($('sim-maps')){
+ const S=10,N=100,el=$('sim-maps'),cv=el.querySelector('canvas'),g=cv.getContext('2d'),svg=el.querySelector('svg');
+ let vote,plan;
+ const nb=i=>{const r=i/S|0,c=i%S,a=[];if(r)a.push(i-S);if(r<S-1)a.push(i+S);if(c)a.push(i-1);if(c<S-1)a.push(i+1);return a};
+ const joined=(p,d)=>{const start=p.indexOf(d),seen=new Set([start]),q=[start];while(q.length)for(const j of nb(q.pop()))if(p[j]===d&&!seen.has(j)){seen.add(j);q.push(j)}return seen.size===S};
+ const walk=(p,steps)=>{for(let t=0,done=0;done<steps&&t<steps*60;t++){const i=Math.random()*N|0,o=nb(i).filter(j=>p[j]!==p[i]);if(!o.length)continue;
+   const a=p[i],b=p[o[Math.random()*o.length|0]],c=[];for(let k=0;k<N;k++)if(p[k]===b&&nb(k).some(j=>p[j]===a&&j!==i))c.push(k);if(!c.length)continue;
+   const k=c[Math.random()*c.length|0];p[i]=b;p[k]=a;if(joined(p,a)&&joined(p,b))done++;else{p[i]=a;p[k]=b}}return p};
+ const seats=p=>{const t=Array(10).fill(0);p.forEach((d,i)=>t[d]+=vote[i]);return t.reduce((s,x)=>s+(x>5?1:x===5?0.5:0),0)};
+ const voters=()=>{let seed=11;const rnd=()=>(seed=(seed*48271)%2147483647)/2147483647,c=$('mp-c').value/10,share=+$('mp-v').value;
+  const score=Array.from({length:N},(_,i)=>(1-c)*rnd()+c*(1-Math.hypot(i%S,i/S|0)/13)+0.15*c*rnd());
+  const order=score.map((v,i)=>[v,i]).sort((a,b)=>b[0]-a[0]);vote=Array(N).fill(0);order.slice(0,share).forEach(x=>vote[x[1]]=1)};
+ const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+ const draw=()=>{g.clearRect(0,0,300,300);const a=css('--acc'),l=css('--line'),f=css('--fg');
+  vote.forEach((v,i)=>{g.fillStyle=v?a:l;g.fillRect((i%S)*30+3,(i/S|0)*30+3,24,24)});
+  g.strokeStyle=f;g.lineWidth=3;g.beginPath();
+  plan.forEach((d,i)=>{const x=(i%S)*30,y=(i/S|0)*30;if(i%S<S-1&&plan[i+1]!==d){g.moveTo(x+30,y);g.lineTo(x+30,y+30)}if(i<N-S&&plan[i+S]!==d){g.moveTo(x,y+30);g.lineTo(x+30,y+30)}});
+  g.stroke();g.strokeRect(1.5,1.5,297,297)};
+ const say=()=>$('mp-out').textContent=`With these lines Blue wins ${seats(plan)} of 10 districts (a tied district counts as half), with ${$('mp-v').value}% of the neighborhoods.`;
+ const reset=()=>{['mp-v','mp-c'].forEach(i=>show($(i)));voters();plan=Array.from({length:N},(_,i)=>i/S|0);walk(plan,400);draw();say();svg.innerHTML=''};
+ $('mp-go').addEventListener('click',()=>{walk(plan,60);draw();say()});
+ $('mp-all').addEventListener('click',()=>{const c=Array(21).fill(0),p=plan.slice();for(let m=0;m<1000;m++){walk(p,30);c[Math.round(2*seats(p))]++}
+  plan=p;draw();say();const top=Math.max(...c);
+  svg.innerHTML=c.map((k,i)=>k?`<rect class="col" x="${22+i*16}" y="${135-120*k/top}" width="12" height="${120*k/top}"/>`:'').join('')
+   +Array.from({length:11},(_,k)=>`<text x="${28+k*32}" y="150" text-anchor="middle">${k}</text>`).join('')+'<text x="180" y="165" text-anchor="middle">Districts won by Blue, in 1,000 maps</text>'});
+ ['mp-v','mp-c'].forEach(i=>$(i).addEventListener('input',reset));reset();
 }
 })();
 </script>
