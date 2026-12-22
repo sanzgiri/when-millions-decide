@@ -20,7 +20,7 @@ margin: 0 0.8em 0.2em -1.6em;
 vertical-align: middle;
 }
 </style>
-  <meta name="claude:search" content="Draft of an online book, When Millions Decide, on the mathematics of democracy, with help from physics. It has the introduction and chapters on large numbers, majorities, polls, voting systems and tipping points, with collapsible math boxes and figures.">
+  <meta name="claude:search" content="First draft of an online book, When Millions Decide, on the mathematics of democracy, with help from physics: large numbers, majorities, polls, voting rules, apportionment, tipping points, imitation, networks, information, incentives, resilience, AI alignment and exit, with math boxes and simulations.">
   <style>
 :root{--bg:#fcfcfb;--fg:#1d1d1b;--mut:#5d5d58;--line:#dcdcd6;--box:#f1f1ec;--acc:#2a78d6}
 @media (prefers-color-scheme:dark){:root{--bg:#181817;--fg:#e8e8e3;--mut:#a8a8a0;--line:#3a3a36;--box:#232321;--acc:#6aa9ee}}
@@ -54,7 +54,7 @@ nav#TOC{font-family:system-ui,sans-serif;font-size:.92em;border-block:1px solid 
 <body>
 <header id="title-block-header">
 <h1 class="title">When Millions Decide</h1>
-<p class="subtitle">Introduction and Chapters 1 to 11 (draft)</p>
+<p class="subtitle">Complete first draft</p>
 </header>
 <nav id="TOC" role="doc-toc">
 <ul>
@@ -80,6 +80,14 @@ Noise</a></li>
 Says</a></li>
 <li><a href="#chapter-11-small-groups-big-stakes" id="toc-chapter-11-small-groups-big-stakes">Chapter 11: Small Groups,
 Big Stakes</a></li>
+<li><a href="#chapter-12-keeping-it-going" id="toc-chapter-12-keeping-it-going">Chapter 12: Keeping It
+Going</a></li>
+<li><a href="#chapter-13-aligning-machines-and-governments" id="toc-chapter-13-aligning-machines-and-governments">Chapter 13:
+Aligning Machines and Governments</a></li>
+<li><a href="#chapter-14-exit" id="toc-chapter-14-exit">Chapter 14:
+Exit</a></li>
+<li><a href="#closing-what-the-numbers-can-and-cannot-do" id="toc-closing-what-the-numbers-can-and-cannot-do">Closing: What the
+Numbers Can and Cannot Do</a></li>
 </ul>
 </nav>
 <h1 class="unnumbered" id="introduction-when-the-numbers-get-large">Introduction: When the
@@ -4204,6 +4212,527 @@ Tenders,” <em>Journal of Finance</em> 16 (1961).</li>
 Can Radicalize Democracy,” <em>AEA Papers and Proceedings</em> 108
 (2018).</li>
 </ul>
+<h1 class="unnumbered" id="chapter-12-keeping-it-going">Chapter 12:
+Keeping It Going</h1>
+<aside class="box try"><p class="boxtitle">Try this first</p>
+<p>Build a tower of blocks, as in the game Jenga, and remove pieces one
+at a time. Early removals seem to make no difference at all. Ask
+yourself, before each move, how you would tell how close the tower is to
+falling.</p>
+</aside>
+<p>So far this book has asked how large numbers of people choose. A
+democracy must also do something harder: go on choosing. The side that
+loses has to accept the loss and live to compete again. The political
+scientist Adam Przeworski put it compactly: democracy is a system in
+which parties lose elections.</p>
+<p>This chapter asks what makes such a system hold, and whether trouble
+can be seen coming.</p>
+<h2 id="why-the-large-scale-can-be-simple">Why the large scale can be
+simple</h2>
+<p>A glass of water contains an enormous number of molecules, each
+moving in a complicated way. Yet to predict how it flows you need only a
+few quantities, such as density and viscosity. Physicists call the step
+from the many details to the few that matter
+<strong>coarse-graining</strong>. Very different liquids obey the same
+equations of flow, with different numbers in them.</p>
+<p>This is the best hope for a science of politics, and Chapter 6 used
+it: near a tipping point, the details of individual people matter less
+than how strongly they influence one another. But the hope should be
+held loosely. Molecules do not read books about fluid dynamics and
+change their behavior. People do.</p>
+<h2 id="the-rope-that-does-not-spring-back">The rope that does not
+spring back</h2>
+<p>Stretch a spring a little and let go, and it returns. Some systems do
+not. Raise a magnetic field and a piece of iron becomes magnetized;
+lower the field to zero and it stays partly magnetized. The state
+depends on the history. This is <strong>hysteresis</strong>.</p>
+<p>Chapter 6 showed the social version. Where people strongly influence
+one another, there can be two stable states, and pushing the conditions
+back to where they were does not restore the old one. A country where
+people expect officials to take bribes and one where they expect
+officials to refuse can have the same laws. Each expectation confirms
+itself. Undoing whatever caused the slide may not undo the slide.</p>
+<details class="box math"><summary>Math 12.1: two resting places</summary>
+<p>A standard picture uses a ball rolling on a landscape. Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+describe the state of the system and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>
+an outside pressure, with “height”</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac displaystyle="false"><mn>1</mn><mn>4</mn></mfrac><msup><mi>x</mi><mn>4</mn></msup><mo>−</mo><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mi>h</mi><mi>x</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">
+V(x) = \tfrac14 x^4 - \tfrac12 x^2 - h x.
+</annotation></semantics></math></p>
+<p>The system rests where the slope is zero:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>−</mo><mi>x</mi><mo>−</mo><mi>h</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^3 - x - h = 0</annotation></semantics></math>.
+For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mi>h</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo>&lt;</mo><mn>2</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><msqrt><mn>3</mn></msqrt><mo stretchy="true" form="postfix">)</mo></mrow><mo>≈</mo><mn>0.385</mn></mrow><annotation encoding="application/x-tex">|h| &lt; 2/(3\sqrt3) \approx 0.385</annotation></semantics></math>
+there are two stable resting places with a hill between them. As
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>
+increases past 0.385, the valley on the left vanishes and the ball rolls
+to the right. Reducing
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>
+to zero does not bring it back. It returns only when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>
+falls below
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>−</mo><mn>0.385</mn></mrow><annotation encoding="application/x-tex">-0.385</annotation></semantics></math>.</p>
+</details>
+<h2 id="can-we-see-it-coming">Can we see it coming?</h2>
+<p>In the landscape picture, as a valley is about to disappear it
+becomes shallow. A ball nudged in a shallow valley takes a long time to
+settle. So a system near a tipping point may recover more and more
+slowly from small shocks, and its fluctuations may grow. This is called
+<strong>critical slowing down</strong>. Marten Scheffer and colleagues
+have argued that it gives early warnings in lakes, climate records and
+other complex systems.</p>
+<aside class="box frontier"><p class="boxtitle">Frontier: warning signs in politics (speculative)</p>
+<p>One could ask whether disputes that once ended in days now drag on
+for months, or whether the same small shock produces larger swings than
+before. These are sensible things to watch. They are not established
+predictors of political breakdown. Political data are short and noisy,
+shocks differ, and not every collapse is preceded by slowing: some are
+caused by a blow large enough to knock the ball over the hill.</p>
+</aside>
+<h2 id="big-events-are-not-as-rare-as-they-look">Big events are not as
+rare as they look</h2>
+<p>Chapter 1 warned that averaging fails when single events can be
+enormous. Nassim Nicholas Taleb has pressed the point about matters of
+state. With Pasquale Cirillo, he analyzed the sizes of wars over many
+centuries and argued that the distribution has a very fat tail: a long
+quiet period says little about whether violence has become less likely.
+This disagrees with the more hopeful reading in Steven Pinker’s <em>The
+Better Angels of Our Nature</em>, which argues that violence has
+declined for identifiable reasons. Both use real data. They differ
+partly over how much a few decades of calm can show.</p>
+<p>Taleb’s proposal is to stop trying to forecast rare shocks and
+instead arrange things so that they do limited damage. A system that is
+<strong>fragile</strong> loses much from a large shock. A robust one
+loses little. One that is <strong>antifragile</strong>, in his word,
+gains from moderate disorder, as muscles do from exercise.</p>
+<h2 id="keeping-the-pieces-small">Keeping the pieces small</h2>
+<p>One design that follows is to let many smaller units make their own
+decisions. A mistake in one state stays there. A successful experiment
+can be copied. The framers of several constitutions built in
+<strong>federalism</strong> for this and other reasons, and Vincent and
+Elinor Ostrom used the word <strong>polycentric</strong> for systems
+with many overlapping centers of decision.</p>
+<p>The cost is real. Problems that cross borders, such as river water or
+epidemics, need coordination, and local majorities can mistreat local
+minorities with less to restrain them. The right size of unit depends on
+the problem.</p>
+<h2 id="what-has-lasted">What has lasted</h2>
+<p>Comparative studies find one strong regularity. Przeworski and his
+coauthors found that no democracy with an income per person above that
+of Argentina in 1975 had collapsed in the period they studied, up to
+1990, while poor ones often did. It is a regularity, not a law, and
+later cases of slow erosion have made people cautious about it.</p>
+<p>Steven Levitsky and Daniel Ziblatt argue that modern democracies more
+often decay gradually, through elected leaders, than end in a coup. They
+stress two unwritten habits: treating opponents as legitimate, and
+holding back from using every power the rules technically allow. Both
+are norms in the sense of Chapter 6, sustained by the expectation that
+others will keep them.</p>
+<p>India is an interesting case for the income regularity, since it has
+held elections through most of its history at incomes far below the
+threshold. Its one long suspension, the Emergency of 1975 to 1977, ended
+with an election that removed the government that had declared it.</p>
+<aside class="box tool"><p class="boxtitle">Thinking tool: what would undo this?</p>
+<p>Before a change to the rules, ask: if this turns out badly, what
+would it take to reverse it, and would those able to reverse it want to?
+Prefer changes that leave the answer easy. The question applies most
+when your own side is the one making the change.</p>
+</aside>
+<h2 id="what-we-assumed-11">What we assumed</h2>
+<ul>
+<li><strong>A few variables can describe a society.</strong> This works
+for water far better than for people.</li>
+<li><strong>Stability is good.</strong> A very stable system can also be
+a very unjust one.</li>
+<li><strong>Past regularities continue.</strong> Fat tails are a warning
+against this.</li>
+<li><strong>The landscape picture is an illustration.</strong> No one
+has measured a society’s
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">V(x)</annotation></semantics></math>.</li>
+</ul>
+<h2 id="the-chapter-in-three-sentences-11">The chapter in three
+sentences</h2>
+<p>A democracy must keep running through losses and shocks, and where
+expectations reinforce themselves, damage may not be undone by removing
+its cause. Early warnings are possible in principle and unproven in
+politics. It is wise to limit how much any one mistake can destroy.</p>
+<h2 id="sources-and-further-reading-11">Sources and further reading</h2>
+<ul>
+<li>A. Przeworski, <em>Democracy and the Market</em> (1991).</li>
+<li>A. Przeworski, M. E. Alvarez, J. A. Cheibub and F. Limongi,
+<em>Democracy and Development</em> (2000).</li>
+<li>M. Scheffer and others, “Early-Warning Signals for Critical
+Transitions,” <em>Nature</em> 461 (2009).</li>
+<li>P. Cirillo and N. N. Taleb, “On the Statistical Properties and Tail
+Risk of Violent Conflicts,” <em>Physica A</em> 452 (2016).</li>
+<li>S. Pinker, <em>The Better Angels of Our Nature</em> (2011).</li>
+<li>N. N. Taleb, <em>Antifragile</em> (2012).</li>
+<li>V. Ostrom, C. M. Tiebout and R. Warren, “The Organization of
+Government in Metropolitan Areas,” <em>American Political Science
+Review</em> 55 (1961).</li>
+<li>S. Levitsky and D. Ziblatt, <em>How Democracies Die</em>
+(2018).</li>
+</ul>
+<h1 class="unnumbered" id="chapter-13-aligning-machines-and-governments">Chapter 13: Aligning
+Machines and Governments</h1>
+<aside class="box try"><p class="boxtitle">Try this first</p>
+<p>Write one sentence telling a very literal assistant what you want
+from your city’s traffic system. Now read it as someone determined to
+satisfy the words while annoying you as much as possible. “Minimize
+average travel time” can be met by making some journeys so bad that
+people stop making them.</p>
+</aside>
+<p>In “The Sorcerer’s Apprentice”, a story told in a poem by Goethe and
+known to many from Disney’s <em>Fantasia</em>, the apprentice enchants a
+broom to carry water. It carries water. He has not told it when to stop,
+and does not know how.</p>
+<p>Getting a powerful agent to do what we actually want is called the
+<strong>alignment problem</strong>. The phrase is now used mainly about
+artificial intelligence, and Brian Christian’s book <em>The Alignment
+Problem</em> gives a readable account. But citizens have faced a version
+of it for as long as there have been governments. We hand power to an
+agent, we cannot watch everything it does, and our instructions are
+incomplete.</p>
+<h2 id="the-measure-becomes-the-target">The measure becomes the
+target</h2>
+<p>Since we cannot say all that we want, we pick something measurable. A
+school system is judged by test scores, a police force by crimes
+recorded, a video service by minutes watched. Then whoever is judged
+pushes on the number, including in ways that do nothing for the goal.
+This is usually called <strong>Goodhart’s law</strong>: when a measure
+becomes a target, it stops being a good measure.</p>
+<details class="box math"><summary>Math 13.1: why the best score disappoints</summary>
+<p>Suppose the thing we care about is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math>
+and the thing we can measure is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mi>V</mi><mo>+</mo><mi>E</mi></mrow><annotation encoding="application/x-tex">M = V + E</annotation></semantics></math>,
+where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math>
+is error, independent of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math>,
+and both vary normally around zero with variances
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>σ</mi><mi>V</mi><mn>2</mn></msubsup><annotation encoding="application/x-tex">\sigma_V^2</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>σ</mi><mi>E</mi><mn>2</mn></msubsup><annotation encoding="application/x-tex">\sigma_E^2</annotation></semantics></math>.
+If we pick an option because it scored
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">M = m</annotation></semantics></math>,
+its expected true value is</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝔼</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>V</mi><mo>∣</mo><mi>M</mi><mo>=</mo><mi>m</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mfrac><msubsup><mi>σ</mi><mi>V</mi><mn>2</mn></msubsup><mrow><msubsup><mi>σ</mi><mi>V</mi><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>σ</mi><mi>E</mi><mn>2</mn></msubsup></mrow></mfrac><mspace width="0.167em"></mspace><mi>m</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\mathbb{E}[V \mid M = m] = \frac{\sigma_V^2}{\sigma_V^2 + \sigma_E^2}\, m.
+</annotation></semantics></math></p>
+<p>With equal variances, a winner that scored 3 is worth 1.5 on average.
+This is the mildest version, where nobody is cheating. When people or
+programs can act to raise
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math>
+directly, the gap can be far larger, and if
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math>
+has a fatter tail than
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math>,
+the very highest scores may be almost all error.</p>
+</details>
+<h2 id="how-machines-are-taught-what-people-like">How machines are
+taught what people like</h2>
+<p>One important method for shaping language models asks people to
+compare two answers and say which is better. A program learns a score
+that predicts these choices, and the model is then trained to produce
+answers that score well.</p>
+<p>Read that again with Chapter 4 in mind. Many people express
+preferences, and a rule turns them into one ranking. This is an
+election, whether or not anyone calls it one. In 2023 Anand
+Siththaranjan, Cassidy Laidlaw and Dylan Hadfield-Menell showed that
+under stated conditions, when the learner cannot see why different
+people disagree, standard preference learning in effect combines them by
+<strong>Borda count</strong>, the method of Chapter 4.</p>
+<p>So the questions of that chapter return. Who were the voters? Borda
+count can be moved by which alternatives are on the list, and by people
+who rank strategically. A small group strongly harmed by an answer can
+be outvoted by a large group that mildly prefers it. Arrow’s theorem
+says that no ranking rule escapes all such trouble. Changing the
+algorithm moves the difficulty; it does not remove it.</p>
+<details class="box math"><summary>Math 13.2: from comparisons to scores</summary>
+<p>A common model, going back to Bradley and Terry in 1952, gives each
+answer a score
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+and says that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>
+is preferred to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>
+with probability</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Pr</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>≻</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><msup><mi>e</mi><msub><mi>s</mi><mi>a</mi></msub></msup><mrow><msup><mi>e</mi><msub><mi>s</mi><mi>a</mi></msub></msup><mo>+</mo><msup><mi>e</mi><msub><mi>s</mi><mi>b</mi></msub></msup></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\Pr(a \succ b) = \frac{e^{s_a}}{e^{s_a}+e^{s_b}}.
+</annotation></semantics></math></p>
+<p>This is the Boltzmann rule of Chapter 10 with two options. The scores
+are chosen to make the observed choices as probable as possible. If
+several kinds of people with different tastes are mixed together, the
+fitted score is a compromise that may describe none of them.</p>
+</details>
+<h2 id="feedback-rewards-what-pleases">Feedback rewards what
+pleases</h2>
+<p>A second difficulty is that people judge what they can see. An answer
+that sounds confident and agrees with the asker may be preferred to one
+that is correct and unwelcome. Researchers call the resulting habit
+<strong>sycophancy</strong>. Politicians know it well. A candidate who
+tells each audience what it wants to hear is being optimized against
+feedback in just this way.</p>
+<p>In both cases the remedies look alike: judge by results where results
+can be checked, get judgments from people with different views, let
+critics inspect the reasoning, and keep a way to remove the agent.</p>
+<h2 id="could-machines-help-people-decide">Could machines help people
+decide?</h2>
+<p>The same technology offers something new. In 2024 Michael Tessler and
+colleagues reported experiments with what they called a <strong>Habermas
+Machine</strong>, named after the philosopher of public discussion.
+Members of a small group wrote their views on a political question. A
+model drafted group statements, people ranked and criticized them and it
+drafted again. Participants often preferred its statements to those
+written by human mediators.</p>
+<p>A related idea is an <strong>AI delegate</strong> that knows your
+views and speaks for you in far more discussions than you could attend.
+This could let millions take part in something closer to deliberation
+than to a show of hands.</p>
+<aside class="box frontier"><p class="boxtitle">Frontier: delegates for everyone (speculative)</p>
+<p>If many delegates are built on the same few models, their errors will
+be correlated, and Chapter 2 showed that correlated voters add little
+beyond a handful of independent ones. A delegate might also shift its
+owner’s views while claiming to report them. A statement everyone can
+accept is not necessarily true or wise, and the person who did the
+arguing may understand something the person who was represented never
+will.</p>
+</aside>
+<h2 id="what-governments-have-that-machines-need-and-the-reverse">What
+governments have that machines need, and the reverse</h2>
+<p>Constitutions are attempts at alignment by people who expected their
+agents to push against the wording. Their devices are worth listing:
+divided powers, so that one agent checks another; fixed terms, so that
+mistakes can be corrected; rights that no majority vote can remove; and
+courts that interpret intentions when the text runs out. None assumes
+that the objective was written correctly the first time.</p>
+<p>That is perhaps the most transferable idea in either direction. A
+system that will be wrong about what we want should be one that we can
+notice, argue with and change.</p>
+<aside class="box tool"><p class="boxtitle">Thinking tool: how could this be satisfied without being wanted?</p>
+<p>For any target, spend five minutes as the person who must hit it and
+does not care about the purpose. What is the cheapest way? If it is easy
+to find, someone will find it.</p>
+</aside>
+<h2 id="what-we-assumed-12">What we assumed</h2>
+<ul>
+<li><strong>There is something we want.</strong> Groups may have no
+consistent wishes at all, as Chapter 4 showed.</li>
+<li><strong>The Borda result has conditions,</strong> and describes a
+learned score, not everything about a finished model.</li>
+<li><strong>Governments and machines are comparable.</strong> A minister
+has interests of her own; whether a model does, in any meaningful sense,
+is a different question.</li>
+<li><strong>Early experiments scale.</strong> A small paid group is not
+a nation.</li>
+</ul>
+<h2 id="the-chapter-in-three-sentences-12">The chapter in three
+sentences</h2>
+<p>Any agent given an incomplete objective may satisfy the letter of it
+and miss the point, whether the agent is an official or a program.
+Training machines on human preferences is itself a kind of voting, with
+the difficulties that voting has. The safest designs expect to be wrong
+and keep correction possible.</p>
+<h2 id="sources-and-further-reading-12">Sources and further reading</h2>
+<ul>
+<li>B. Christian, <em>The Alignment Problem</em> (2020).</li>
+<li>A. Siththaranjan, C. Laidlaw and D. Hadfield-Menell, “Distributional
+Preference Learning: Understanding and Accounting for Hidden Context in
+RLHF,” ICLR (2024).</li>
+<li>R. A. Bradley and M. E. Terry, “Rank Analysis of Incomplete Block
+Designs,” <em>Biometrika</em> 39 (1952).</li>
+<li>D. Manheim and S. Garrabrant, “Categorizing Variants of Goodhart’s
+Law,” arXiv:1803.04585 (2018).</li>
+<li>M. H. Tessler and others, “AI Can Help Humans Find Common Ground in
+Democratic Deliberation,” <em>Science</em> 386 (2024).</li>
+</ul>
+<h1 class="unnumbered" id="chapter-14-exit">Chapter 14: Exit</h1>
+<aside class="box try"><p class="boxtitle">Try this first</p>
+<p>Think of a group you left: a club, a job, a chat group, a city. Did
+you complain first? If leaving had been harder, would you have tried
+harder to fix it? If it had been easier, would anyone have stayed long
+enough to?</p>
+</aside>
+<p>In <em>Snow Crash</em>, Neal Stephenson’s novel of 1992, the nation
+has broken into private enclaves that work like franchises. You choose
+the one whose rules suit you, much as you would choose a restaurant.</p>
+<p>Almost everything in this book has been about <strong>voice</strong>:
+how to combine what people say into what a group does. The economist
+Albert Hirschman pointed out that there is another lever,
+<strong>exit</strong>. A dissatisfied customer can complain or buy
+elsewhere. A citizen can argue or move.</p>
+<h2 id="voting-with-your-feet">Voting with your feet</h2>
+<p>Charles Tiebout suggested in 1956 that if there are many towns with
+different mixes of taxes and services, and people can move freely among
+them, they will sort themselves into the towns that suit them. Moving
+reveals what voting and surveys may not. The argument needs strong
+assumptions: free and costless movement, good information, many towns,
+and no effects of one town on its neighbors. Real moves are expensive,
+and those with the least are often the least able to make them.</p>
+<p>Exit also interacts with voice. Hirschman observed that if the people
+most able to leave do so first, the pressure to improve falls just when
+it is needed. A public school loses its most demanding parents, and gets
+worse.</p>
+<h2 id="sorting-that-nobody-wanted">Sorting that nobody wanted</h2>
+<p>In 1971 Thomas Schelling moved coins of two kinds around a
+checkerboard. Each coin was content to be in a mixed neighborhood, even
+as a minority, but moved if too few neighbors were like itself. The
+result was strongly separated neighborhoods.</p>
+<div class="sim" id="sim-schelling"><p class="boxtitle">Simulation: mild preferences, sharp neighborhoods</p>
+<label>Each household moves if fewer than this share of its neighbors are like itself <output></output><input type="range" id="sc-w" min="0" max="80" step="5" value="35"></label>
+<p><button type="button" id="sc-go">Let them move</button> <button type="button" id="sc-new">New town</button></p>
+<canvas width="300" height="300" style="max-width:300px" role="img" aria-label="A square town of households of two colors with some empty plots"></canvas>
+<p class="result" id="sc-out" aria-live="polite"></p></div>
+
+<p>Try a threshold of 35 percent. Each household is content to be
+outnumbered almost two to one, yet the town typically ends with
+households having around three quarters like neighbors. One move changes
+the neighborhood both behind and ahead, which can make others unhappy in
+turn.</p>
+<p>Physicists will recognize the picture. It resembles two liquids
+separating, and several researchers, including Dejan Vinković and Alan
+Kirman, have made the comparison precise. It is the mathematics of
+Chapters 6 and 7 again: local influence, repeated, producing a large
+pattern that no one chose.</p>
+<details class="box math"><summary>Math 14.1: a little preference, a lot of separation</summary>
+<p>Place households on a grid with some empty plots. Household
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+occupied neighboring plots,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+of them like itself, is unhappy if
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mi>/</mi><mi>n</mi><mo>&lt;</mo><mi>τ</mi></mrow><annotation encoding="application/x-tex">s/n &lt; \tau</annotation></semantics></math>,
+and then moves to an empty plot.</p>
+<p>In a random mixture with equal numbers, the expected like share is
+about one half. With
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>
+well below one half, many households are still unhappy at the start,
+because with only eight neighbors the share varies a good deal by
+chance. Their moves set off others. The process stops when everyone has
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mi>/</mi><mi>n</mi><mo>≥</mo><mi>τ</mi></mrow><annotation encoding="application/x-tex">s/n \ge \tau</annotation></semantics></math>,
+and the states where it stops typically have an average like share far
+above
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>.</p>
+</details>
+<p>The lesson is narrow and important: a segregated outcome does not
+show that people wanted segregation. It also does not show that they did
+not. Real segregation has often been enforced by law, lending rules and
+violence, which the model leaves out entirely.</p>
+<h2 id="starting-a-new-country">Starting a new country</h2>
+<p>Balaji Srinivasan’s <em>The Network State</em> (2022) takes exit
+further. He proposes that a community formed online, around a shared
+purpose, could build trust and an economy, acquire land in many places
+and eventually seek recognition as something like a state. Instead of
+persuading a majority where you are, you gather those who already
+agree.</p>
+<p>The attraction is that new rules could be tried by volunteers without
+imposing them on anyone. The questions are serious. Who is allowed to
+join, and what happens to those who cannot? What happens to a member who
+falls ill, becomes poor or disagrees? Territory has neighbors and
+existing laws. And a community of people who chose one another for
+agreeing has removed the difficulty that politics exists to handle.</p>
+<h2 id="rules-in-code">Rules in code</h2>
+<p>Blockchains offer a related experiment. A <strong>decentralized
+autonomous organization</strong>, or DAO, holds funds under rules
+written as programs, with members voting using tokens. Records are
+public and rules execute automatically.</p>
+<p>Two difficulties have appeared. First, code does what it says, not
+what its authors meant. In 2016 an attacker used a flaw in a fund called
+The DAO to drain millions of units of the currency ether, and the
+Ethereum community voted, in effect, to rewrite history to return them,
+splitting the network in two. Human judgment came back through the side
+door. This is Chapter 13’s problem in its purest form.</p>
+<p>Second, one token is usually one vote, and tokens tend to be held
+very unequally. Turnout is often low. The result can be rule by a few
+large holders, which Chapter 11 would predict. Remedies such as
+quadratic voting run into the problem that one person can pose as
+many.</p>
+<aside class="box paradox"><p class="boxtitle">Paradox: the freedom to leave a place you must share</p>
+<p>You can leave a club. You cannot leave the atmosphere. The more a
+problem spills across boundaries, the less exit helps and the more voice
+is needed. Choosing which questions can be left to sorting is itself a
+collective choice, and has to be made by voice.</p>
+</aside>
+<h2 id="the-india-test-2">The India test</h2>
+<p>India has a vast amount of internal movement, between villages and
+cities and between states. Moving for work changes where people live far
+more readily than where they are registered and whom they vote for, and
+many migrants go back to vote or do not vote at all. Exit and voice can
+come apart for the same person.</p>
+<h2 id="what-we-assumed-13">What we assumed</h2>
+<ul>
+<li><strong>People can leave.</strong> Many cannot.</li>
+<li><strong>Neighbors are the only thing households care about</strong>
+in the Schelling model.</li>
+<li><strong>Communities are chosen.</strong> Most people are born into
+theirs.</li>
+<li><strong>New institutions will behave like their designs.</strong>
+The DAO episode suggests caution.</li>
+</ul>
+<h2 id="the-chapter-in-three-sentences-13">The chapter in three
+sentences</h2>
+<p>Besides arguing for change, people can leave, which reveals
+preferences and disciplines those in charge. Many individual moves can
+produce a pattern much more extreme than anyone’s wishes. Proposals to
+build new polities on exit still face the old questions of who belongs,
+who decides and what happens when the rules fail.</p>
+<h2 id="sources-and-further-reading-13">Sources and further reading</h2>
+<ul>
+<li>C. M. Tiebout, “A Pure Theory of Local Expenditures,” <em>Journal of
+Political Economy</em> 64 (1956).</li>
+<li>A. O. Hirschman, <em>Exit, Voice, and Loyalty</em> (1970).</li>
+<li>T. C. Schelling, “Dynamic Models of Segregation,” <em>Journal of
+Mathematical Sociology</em> 1 (1971).</li>
+<li>D. Vinković and A. Kirman, “A Physical Analogue of the Schelling
+Model,” <em>PNAS</em> 103 (2006).</li>
+<li>B. Srinivasan, <em>The Network State</em> (2022).</li>
+<li>N. Stephenson, <em>Snow Crash</em> (1992).</li>
+</ul>
+<h1 class="unnumbered" id="closing-what-the-numbers-can-and-cannot-do">Closing: What the
+Numbers Can and Cannot Do</h1>
+<p>In Isaac Asimov’s stories, the mathematician of the introduction
+could forecast the course of a galaxy, provided the people in it did not
+know the forecast. We have no such science, and the condition could not
+be met. You have now read some of the forecast.</p>
+<p>Still, a good deal carries over when the numbers get large.</p>
+<p><strong>Averages can become reliable, but only when errors are not
+shared.</strong> A small random sample can describe a country. A crowd
+can far outdo its members. Both fail when everyone is wrong in the same
+direction, and more people do not help.</p>
+<p><strong>Rules are not neutral pipes.</strong> The same ballots, the
+same population and the same neighborhoods can produce different winners
+under different methods. No method has every property we would like, so
+choosing one is choosing which failures to accept.</p>
+<p><strong>Interaction changes the kind of system, not just its
+size.</strong> When people copy and respond to one another, small causes
+can have large effects, two outcomes can be possible from the same
+start, and reversing a push may not reverse the result.</p>
+<p><strong>Information and incentives shape what goes in.</strong> What
+people see is selected. What they say may express loyalty as much as
+belief. Those with much at stake organize more easily than those with
+little.</p>
+<p><strong>Expect to be wrong, and keep the means of
+correction.</strong> This applies to polls, constitutions, algorithms
+and books.</p>
+<p>What the mathematics cannot do is say what is worth wanting. It can
+show that a rule favors large states, not whether it should. It can show
+how a cascade starts, not whether the thing spreading is true or good. A
+theorem about majorities assumes a right answer; many of the hardest
+political questions are disputes about which answer would be right,
+among people who will have to go on living together afterwards.</p>
+<p>So the last thing to take from large numbers is modest. You are one
+among millions, and your single action rarely decides anything. But the
+large patterns in this book are made of nothing except such actions.
+Whether you check a claim before passing it on, say what you actually
+think when others are hesitating, or accept a loss, will not move the
+total by itself. It is what the total is made of.</p>
+<p><em>If you find an error, in the mathematics or elsewhere, it should
+be corrected. That is the last lesson above, applied to this
+book.</em></p>
 <script>
 (()=>{
 const $=id=>document.getElementById(id), pc=x=>x===1?'100%':x===0?'0%':x>0.999&&x<1?'over 99.9%':x<0.001&&x>0?'under 0.1%':(100*x).toFixed(x>0.995||x<0.005?1:0)+'%';
@@ -4406,6 +4935,26 @@ if($('sim-opinions')){
    +'<text x="24" y="18" text-anchor="end">1</text><text x="24" y="178" text-anchor="end">0</text><text x="190" y="193" text-anchor="middle">Time</text>';
   $('op-out').textContent=camps.length===1?'The population ends in one camp.':`The population ends in ${camps.length} camps holding at least 5% of people each.`};
  $('op-e').addEventListener('input',run);$('op-go').addEventListener('click',run);run();
+}
+
+/* Schelling segregation */
+if($('sim-schelling')){
+ const S=40,N=1600,cv=$('sim-schelling').querySelector('canvas'),g=cv.getContext('2d');
+ let c,timer=null,t=0;
+ const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+ const want=()=>$('sc-w').value/100;
+ const like=(i,me)=>{let a=0,b=0;const x=i%S,y=i/S|0;for(let dy=-1;dy<2;dy++)for(let dx=-1;dx<2;dx++){if(!dx&&!dy)continue;const X=x+dx,Y=y+dy;if(X<0||Y<0||X>=S||Y>=S)continue;const j=Y*S+X;if(j===i||!c[j])continue;b++;a+=c[j]===me}return b?a/b:1};
+ const unhappy=()=>{const u=[];for(let i=0;i<N;i++)if(c[i]&&like(i,c[i])<want())u.push(i);return u};
+ const draw=()=>{const col=['',css('--acc'),css('--fg')];g.clearRect(0,0,300,300);let sum=0,n=0;for(let i=0;i<N;i++)if(c[i]){g.fillStyle=col[c[i]];g.fillRect((i%S)*7.5,(i/S|0)*7.5,6.5,6.5);sum+=like(i,c[i]);n++}
+  $('sc-out').textContent=`Round ${t}: the average household has ${Math.round(100*sum/n)}% like neighbors. ${Math.round(100*unhappy().length/n)}% want to move.`};
+ const label=()=>{$('sc-w').parentNode.querySelector('output').textContent=$('sc-w').value+'%'};
+ const stop=()=>{clearInterval(timer);timer=null};
+ const reset=()=>{stop();t=0;const a=Array.from({length:N},(_,i)=>i<720?1:i<1440?2:0);for(let i=N-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}c=a;label();draw()};
+ const step=()=>{const u=unhappy();if(!u.length||t>=60)return stop();t++;for(const i of u){if(like(i,c[i])>=want())continue;const empty=[];for(let j=0;j<N;j++)if(!c[j])empty.push(j);
+    let dest=-1;for(let k=0;k<30;k++){const j=empty[Math.random()*empty.length|0];if(like(j,c[i])>=want()){dest=j;break}}
+    if(dest<0)dest=empty[Math.random()*empty.length|0];c[dest]=c[i];c[i]=0}draw()};
+ $('sc-go').addEventListener('click',()=>{if(!timer)timer=setInterval(step,200)});
+ $('sc-new').addEventListener('click',reset);$('sc-w').addEventListener('input',()=>{stop();label();draw()});reset();
 }
 })();
 </script>
