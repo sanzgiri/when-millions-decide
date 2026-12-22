@@ -54,7 +54,7 @@ nav#TOC{font-family:system-ui,sans-serif;font-size:.92em;border-block:1px solid 
 <body>
 <header id="title-block-header">
 <h1 class="title">When Millions Decide</h1>
-<p class="subtitle">Introduction and Chapters 1 to 6 (draft)</p>
+<p class="subtitle">Introduction and Chapters 1 to 8 (draft)</p>
 </header>
 <nav id="TOC" role="doc-toc">
 <ul>
@@ -72,6 +72,9 @@ System</a></li>
 Power</a></li>
 <li><a href="#chapter-6-tipping-points-and-common-knowledge" id="toc-chapter-6-tipping-points-and-common-knowledge">Chapter 6:
 Tipping Points and Common Knowledge</a></li>
+<li><a href="#chapter-7-imitation-and-noise" id="toc-chapter-7-imitation-and-noise">Chapter 7: Imitation and
+Noise</a></li>
+<li><a href="#chapter-8-who-hears-whom" id="toc-chapter-8-who-hears-whom">Chapter 8: Who Hears Whom</a></li>
 </ul>
 </nav>
 <h1 class="unnumbered" id="introduction-when-the-numbers-get-large">Introduction: When the
@@ -2971,6 +2974,534 @@ Committed Minorities,” <em>Physical Review E</em> 84 (2011).</li>
 <li>D. Centola and M. Macy, “Complex Contagions and the Weakness of Long
 Ties,” <em>American Journal of Sociology</em> 113 (2007).</li>
 </ul>
+<h1 class="unnumbered" id="chapter-7-imitation-and-noise">Chapter 7:
+Imitation and Noise</h1>
+<aside class="box try"><p class="boxtitle">Try this first</p>
+<p>Write down the first names of the children born to people you know in
+the last few years. Are any names repeated? Now ask why each family
+chose theirs. You will probably hear reasons: a grandparent, a meaning,
+a sound. Keep that in mind, because this chapter gets surprisingly far
+by ignoring every reason you were given.</p>
+</aside>
+<p>A few baby names are given to enormous numbers of children. Most are
+given to very few. Which names are at the top changes over the years,
+without anyone deciding that it should.</p>
+<p>In 2003 the researchers Matthew Hahn and Alexander Bentley proposed
+an explanation that leaves out meaning, fashion magazines and family
+history. Suppose most parents, in effect, pick a name that someone else
+already has, and a few invent something new. That is nearly all. A model
+of this kind reproduced the broad pattern of how common different names
+were in the United States. It is the same mathematics that biologists
+use for genes that spread by chance, without being any better than the
+alternatives.</p>
+<p>No parent would describe the choice this way. The claim is not that
+each person copies blindly. It is that when millions of choices, each
+with its own reasons, are added together, the reasons may wash out and
+leave a pattern that copying alone would produce. This chapter asks how
+far that idea goes in politics.</p>
+<h2 id="the-voter-model">The voter model</h2>
+<p>The simplest version is so simple that it sounds like a joke. Each
+person holds one of two opinions. At each step, one person, chosen at
+random, picks another at random and adopts that person’s opinion.
+Physicists and mathematicians call this the <strong>voter
+model</strong>. It contains no arguments, no evidence and no
+self-interest.</p>
+<p>What happens? The share holding each opinion wanders up and down.
+Sooner or later, by chance, one side reaches 100 percent. Once that
+happens nothing can change, because there is nobody left with the other
+view to copy.</p>
+<p>Two features are worth noticing. First, which side wins is a matter
+of luck, but not of even luck: if 30 percent start with opinion A, then
+A wins in 30 percent of runs. Pure copying favors neither side. Second,
+the time to agreement grows with the size of the group. A village of
+copiers agrees quickly. A nation of copiers takes a very long time.</p>
+<p>On a map, where people copy only their neighbors, patches of like
+opinion appear and slowly grow, with ragged edges between them.</p>
+<h2 id="add-a-little-independence">Add a little independence</h2>
+<p>Nobody copies all the time. So add one ingredient. Now and then,
+instead of copying, a person makes up her own mind by tossing a coin.
+Call this <strong>noise</strong>, not because the decision is foolish
+but because it has nothing to do with what others are doing.</p>
+<p>This changes everything, and in an interesting way. Agreement can
+never be permanent, since someone will always wander off. What we can
+ask is what the group looks like over a long stretch of time. There are
+two possibilities.</p>
+<ul>
+<li><strong>When independence is common enough</strong>, the group stays
+near half and half, with small fluctuations.</li>
+<li><strong>When independence is rare</strong>, the group spends most of
+its time near one extreme. It is nearly all A for a long while, then
+quite suddenly swings and is nearly all B.</li>
+</ul>
+<p>With 100 people, the boundary between the two is a surprisingly small
+amount of independence: about one decision in fifty. Below that, copying
+dominates and the group lurches from side to side. Above it, the group
+is stable and divided.</p>
+<p>The best known version of this idea started with ants. Ants offered
+two identical food sources often pile onto one, and later switch to the
+other. Alan Kirman showed in 1993 that recruitment plus occasional
+independent exploration produces exactly this behavior, and suggested
+that crowds of investors may behave in a similar way.</p>
+<p>Try it. Each square is a person who copies a neighbor, with an
+occasional change of mind.</p>
+<div class="sim" id="sim-voter"><p class="boxtitle">Simulation: copy your neighbor</p>
+<label>Noise: chance of deciding by coin toss instead of copying <output></output><input type="range" id="vm-e" min="0" max="10" value="0"></label>
+<label><input type="checkbox" id="vm-all"> Copy anyone in the grid, not just a neighbor</label>
+<p><button type="button" id="vm-go">Start</button> <button type="button" id="vm-new">New grid</button></p>
+<canvas width="300" height="300" style="max-width:300px" role="img" aria-label="A grid of people, each holding one of two opinions shown in two colors"></canvas>
+<p class="result" id="vm-out" aria-live="polite"></p></div>
+
+<p>Start with no noise and watch patches form and slowly grow. Left long
+enough, one color takes over, though on a grid this size that takes
+patience. Then add a tiny amount. Then a lot. Notice also the option to
+let people copy anyone, not only neighbors. The patches vanish, and the
+whole grid rises and falls together.</p>
+<details class="box math"><summary>Math 7.1: the noisy voter model</summary>
+<p>Take
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+people,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+of whom hold opinion A. At each step one person is chosen. With
+probability
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>
+she picks an opinion at random. Otherwise she copies one of the other
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">N-1</annotation></semantics></math>
+people. The count goes up or down by one with probabilities</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>W</mi><mo>+</mo></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>k</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mrow><mi>N</mi><mo>−</mo><mi>k</mi></mrow><mi>N</mi></mfrac><mrow><mo stretchy="true" form="prefix">[</mo><mfrac><mi>ε</mi><mn>2</mn></mfrac><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>ε</mi><mo stretchy="true" form="postfix">)</mo></mrow><mfrac><mi>k</mi><mrow><mi>N</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo stretchy="true" form="postfix">]</mo></mrow><mo>,</mo><mspace width="1.0em"></mspace><msub><mi>W</mi><mo>−</mo></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>k</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mi>k</mi><mi>N</mi></mfrac><mrow><mo stretchy="true" form="prefix">[</mo><mfrac><mi>ε</mi><mn>2</mn></mfrac><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>ε</mi><mo stretchy="true" form="postfix">)</mo></mrow><mfrac><mrow><mi>N</mi><mo>−</mo><mi>k</mi></mrow><mrow><mi>N</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo stretchy="true" form="postfix">]</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+W_+(k) = \frac{N-k}{N}\left[\frac{\varepsilon}{2} + (1-\varepsilon)\frac{k}{N-1}\right], \quad
+W_-(k) = \frac{k}{N}\left[\frac{\varepsilon}{2} + (1-\varepsilon)\frac{N-k}{N-1}\right].
+</annotation></semantics></math></p>
+<p>In the long run the flow between neighboring counts balances,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>k</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><msub><mi>W</mi><mo>+</mo></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>k</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>π</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>k</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><msub><mi>W</mi><mo>−</mo></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>k</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\pi(k)\,W_+(k) = \pi(k+1)\,W_-(k+1)</annotation></semantics></math>,
+which can be solved step by step. The answer is the
+<em>beta-binomial</em> distribution with both parameters equal to</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mfrac><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>N</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>ε</mi></mrow><mrow><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>ε</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+a = \frac{(N-1)\,\varepsilon}{2(1-\varepsilon)}.
+</annotation></semantics></math></p>
+<p>If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">a &gt; 1</annotation></semantics></math>
+the distribution peaks at half and half. If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">a &lt; 1</annotation></semantics></math>
+it piles up at both ends. At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">a = 1</annotation></semantics></math>,
+which is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mn>2</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>N</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\varepsilon = 2/(N+1)</annotation></semantics></math>,
+every count from 0 to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+is equally likely.</p>
+<p>With
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\varepsilon = 0</annotation></semantics></math>
+the average share never changes, since each person is as likely to be
+copied as to copy. A quantity like this is called a <em>martingale</em>,
+and it is why the chance that A eventually wins equals A’s starting
+share.</p>
+</details>
+<p>The distribution in the box has appeared before. It is the one used
+in Math 2.5 for voters with shared circumstances, with a correlation of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>a</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">1/(2a+1)</annotation></semantics></math>.
+There, something outside reached everyone. Here, nothing outside happens
+at all: copying alone makes people’s opinions rise and fall together.
+From a single snapshot of the votes, the two cannot be told apart.</p>
+<h2 id="do-real-elections-look-like-this">Do real elections look like
+this?</h2>
+<p>Physicists have spent a quarter of a century looking for regularities
+in election data, and have found some.</p>
+<p>In 2007 Santo Fortunato and Claudio Castellano studied parliamentary
+elections in which voters choose among individual candidates on a
+party’s list, in several European countries. They divided each
+candidate’s votes by the average for the candidates on the same list.
+The distribution of this ratio had very nearly the same shape in
+different countries and different years. Some candidates did twenty
+times better than their list average and some twenty times worse, in
+proportions that hardly varied. A model in which support spreads from
+person to person, like a branching rumor, reproduced the shape.</p>
+<p>In 2014 a group at a research institute in Mallorca studied US
+presidential elections county by county. The spread of county results
+around the national average was about the same in election after
+election, and nearby counties resembled each other, with the resemblance
+fading slowly with distance. A noisy voter model, in which people copy
+those they meet where they live and where they work, reproduced both
+features.</p>
+<p>These are real achievements. They are also narrow. The models say
+nothing about who wins. They describe the <em>scatter</em> around the
+average, and the average itself, the national swing that decides the
+election, is put in from outside.</p>
+<aside class="box tool"><p class="boxtitle">Thinking tool: a good fit is not yet a mechanism</p>
+<p>When a simple model reproduces a curve, ask what else would produce
+the same curve. Bell curves, long tails and slowly fading correlations
+each have many possible causes. A fit becomes evidence for a mechanism
+when the model also predicts something it was not built to match, and
+when rival mechanisms predict something different.</p>
+</aside>
+<h2 id="imitation-is-not-foolishness">Imitation is not foolishness</h2>
+<p>It is tempting to read “voters copy one another” as an insult. It
+need not be.</p>
+<p>No one can check everything. A sensible person relies on others: on a
+friend who follows local affairs, on a relative who has dealt with the
+hospital system, on a neighbor who knows the candidate. Borrowing a
+judgment is often the best use of limited time.</p>
+<p>The trouble is with the sum. Each act of borrowing may be reasonable,
+and yet the more borrowing there is, the fewer separate judgments the
+group contains. Economists call an extreme form of this an
+<strong>information cascade</strong>. Suppose people decide one after
+another, each seeing what those before chose, though not what they knew.
+Once the first few happen to agree, it becomes rational for the next
+person to follow them whatever her own information says. Then so does
+the next. A long line of identical choices can rest on two or three real
+judgments.</p>
+<details class="box math"><summary>Math 7.2: how a cascade starts</summary>
+<p>One of two restaurants is better, and each is equally likely
+beforehand. Each person privately receives a hint that is right with
+probability
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>&gt;</mo><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">q &gt; \tfrac12</annotation></semantics></math>,
+then chooses, having seen all earlier choices. If undecided, she follows
+her own hint.</p>
+<p>The first person follows her hint. The second does too: if the hints
+conflict she is undecided. If the first two chose restaurant A, the
+third sees two hints’ worth of evidence for A and at most one against.
+She picks A whatever her hint says, so her choice reveals nothing, and
+everyone after her is in the same position.</p>
+<p>A cascade can be wrong. In pairs of people, both hints are right with
+probability
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>q</mi><mn>2</mn></msup><annotation encoding="application/x-tex">q^2</annotation></semantics></math>,
+both wrong with probability
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>q</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><annotation encoding="application/x-tex">(1-q)^2</annotation></semantics></math>,
+and otherwise they cancel and the next pair starts afresh. So the chance
+that a cascade settles on the worse restaurant is</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>q</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mrow><msup><mi>q</mi><mn>2</mn></msup><mo>+</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>q</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\frac{(1-q)^2}{q^2 + (1-q)^2}.
+</annotation></semantics></math></p>
+<p>With
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">q = 0.6</annotation></semantics></math>,
+about three cascades in ten end up on the wrong one.</p>
+</details>
+<p>Cascades are also fragile. Because so little information supports
+them, one public fact can reverse them. This is one reason fashions, and
+sometimes political moods, can turn quickly.</p>
+<aside class="box screen"><p class="boxtitle">On screen: the dinner-table vote</p>
+<p>In reality shows that evict a contestant by vote of the others, a
+name often “goes around” the house. By the time of the vote, many cannot
+say where it began. Each person heard it from someone who seemed to know
+something. This has the structure of a cascade: confidence grows with
+each repetition while the information behind it stays where it was.</p>
+</aside>
+<aside class="box frontier"><p class="boxtitle">Frontier: copying a machine (speculative)</p>
+<p>In the voter model, everyone is equally likely to be copied. If a
+growing share of people take their wording and their views from the same
+automated source, it is as if one very popular individual had joined the
+group, never copying anyone back. In the mathematics of the voter model,
+even a few individuals who never change their minds, called
+<em>zealots</em>, can set the long-run average. Whether AI systems act
+like zealots, mirrors or neither is something to measure, not
+assume.</p>
+</aside>
+<h2 id="what-we-assumed-6">What we assumed</h2>
+<ul>
+<li><strong>Only two opinions, and copying is blind.</strong> People
+weigh whom they copy.</li>
+<li><strong>Noise is a coin toss.</strong> Real independent judgment
+usually points somewhere.</li>
+<li><strong>Everyone is equally persuadable.</strong> Loyal partisans
+and stubborn minorities change the results.</li>
+<li><strong>The network is a grid or a crowd.</strong> Chapter 8 looks
+at more realistic ones.</li>
+<li><strong>Matching a statistical pattern does not show why it
+arises.</strong></li>
+</ul>
+<h2 id="the-chapter-in-three-sentences-6">The chapter in three
+sentences</h2>
+<p>Copying plus a little independence can produce long periods of
+near-unanimity, sudden swings and patterns resembling some real election
+data. The model ignores people’s reasons, which is a strength for
+describing totals and a weakness for explaining any one choice. Its main
+lesson is that a large number of opinions may contain a small number of
+independent judgments.</p>
+<h2 id="sources-and-further-reading-6">Sources and further reading</h2>
+<ul>
+<li>M. W. Hahn and R. A. Bentley, “Drift as a Mechanism for Cultural
+Change,” <em>Proceedings of the Royal Society B</em> 270, supplement
+(2003).</li>
+<li>A. Kirman, “Ants, Rationality, and Recruitment,” <em>Quarterly
+Journal of Economics</em> 108 (1993).</li>
+<li>S. Fortunato and C. Castellano, “Scaling and Universality in
+Proportional Elections,” <em>Physical Review Letters</em> 99
+(2007).</li>
+<li>J. Fernández-Gracia and others, “Is the Voter Model a Model for
+Voters?”, <em>Physical Review Letters</em> 112 (2014).</li>
+<li>S. Bikhchandani, D. Hirshleifer and I. Welch, “A Theory of Fads,
+Fashion, Custom, and Cultural Change as Informational Cascades,”
+<em>Journal of Political Economy</em> 100 (1992).</li>
+<li>C. Castellano, S. Fortunato and V. Loreto, “Statistical Physics of
+Social Dynamics,” <em>Reviews of Modern Physics</em> 81 (2009).</li>
+</ul>
+<h1 class="unnumbered" id="chapter-8-who-hears-whom">Chapter 8: Who
+Hears Whom</h1>
+<aside class="box try"><p class="boxtitle">Try this first</p>
+<p>Think of five friends. For each, guess how many friends they have. Is
+the average larger or smaller than the number you have yourself? Most
+people, asked this honestly, find that their friends seem to be better
+connected than they are. This is not (only) modesty.</p>
+</aside>
+<p>So far we have mostly pretended that everyone can hear everyone.
+Nobody lives like that. Each of us hears a few hundred people at most, a
+different few hundred from our neighbor, plus some voices that reach
+millions. The pattern of who hears whom is called a
+<strong>network</strong>, and it can matter more than the number of
+people in it.</p>
+<h2 id="your-friends-have-more-friends-than-you-do">Your friends have
+more friends than you do</h2>
+<p>Start with five people. One of them, the organizer, knows the other
+four. Each of the four knows only the organizer. The average person here
+has 1.6 friends. Now ask each person how many friends their friends
+have. The four each name one friend who has four. The organizer names
+four friends who have one each. Averaged over all these friendships, the
+typical friend has 2.5 friends.</p>
+<p>The reason is that popular people are counted more often: they appear
+on many lists of friends. The sociologist Scott Feld pointed this out in
+1991, and it holds in any network where people differ in how many
+connections they have.</p>
+<p>It has practical uses. If you want early warning of an outbreak,
+don’t watch people at random. Pick people at random, ask each to name a
+friend, and watch the friends. They are more central, so they catch
+things sooner. Nicholas Christakis and James Fowler tried this with
+influenza among Harvard students in 2009, and the friends fell ill about
+two weeks earlier.</p>
+<p>It also has a troubling consequence for opinion. If the
+well-connected hold a view that is rare overall, most people may see it
+in a majority of their contacts and conclude that it is popular.
+Researchers call this the <strong>majority illusion</strong>. In the
+last chapter’s terms, the number of people who appear to be standing is
+not the number who are.</p>
+<details class="box math"><summary>Math 8.1: the friendship paradox</summary>
+<p>Let person
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>
+have
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>k</mi><mi>i</mi></msub><annotation encoding="application/x-tex">k_i</annotation></semantics></math>
+friends. The average number is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><mi>k</mi><mo stretchy="false" form="postfix">⟩</mo><mo>=</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>∑</mo><msub><mi>k</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\langle k\rangle = \frac1n\sum k_i</annotation></semantics></math>.
+Now average over every friendship seen from each side. Person
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>
+appears
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>k</mi><mi>i</mi></msub><annotation encoding="application/x-tex">k_i</annotation></semantics></math>
+times, and brings
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>k</mi><mi>i</mi></msub><annotation encoding="application/x-tex">k_i</annotation></semantics></math>
+friends each time, so the average friend has</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><munder><mo>∑</mo><mi>i</mi></munder><msubsup><mi>k</mi><mi>i</mi><mn>2</mn></msubsup></mrow><mrow><munder><mo>∑</mo><mi>i</mi></munder><msub><mi>k</mi><mi>i</mi></msub></mrow></mfrac><mo>=</mo><mo stretchy="false" form="prefix">⟨</mo><mi>k</mi><mo stretchy="false" form="postfix">⟩</mo><mo>+</mo><mfrac><mrow><mo>Var</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>k</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mo stretchy="false" form="prefix">⟨</mo><mi>k</mi><mo stretchy="false" form="postfix">⟩</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">
+\frac{\sum_i k_i^2}{\sum_i k_i} = \langle k\rangle + \frac{\operatorname{Var}(k)}{\langle k\rangle}
+</annotation></semantics></math></p>
+<p>friends. A variance is never negative, so this is at least
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><mi>k</mi><mo stretchy="false" form="postfix">⟩</mo></mrow><annotation encoding="application/x-tex">\langle k\rangle</annotation></semantics></math>,
+with equality only if everyone has the same number.</p>
+</details>
+<h2 id="connected-or-not">Connected, or not</h2>
+<p>How many links does it take before news can travel across a whole
+society?</p>
+<p>Physicists study this under the name <strong>percolation</strong>,
+after water finding its way through ground coffee. Imagine a great many
+people and add friendships between random pairs, a few at a time. At
+first there are only small clusters. Then, as the average passes
+<strong>one friend each</strong>, something sudden happens. A single
+giant cluster appears, containing a sizeable share of everyone, and it
+grows quickly from there. Below the threshold, a rumor dies in a small
+pocket. Above it, a rumor can cross the country.</p>
+<p>This is another phase transition, like the magnet in Chapter 2.
+Nothing about any one link is special. The change belongs to the
+whole.</p>
+<p>The threshold is lower when some people have very many links, because
+reaching one of them opens many doors. This is why diseases and news are
+so hard to stop in networks with hubs, and why removing a few hubs can
+matter more than removing many ordinary members.</p>
+<details class="box math"><summary>Math 8.2: when a giant cluster appears</summary>
+<p>Follow a chain of links. Arriving at a new person, you find on
+average
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>κ</mi><annotation encoding="application/x-tex">\kappa</annotation></semantics></math>
+further links leading onward. If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>κ</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\kappa &lt; 1</annotation></semantics></math>
+each chain tends to die out. If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>κ</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\kappa &gt; 1</annotation></semantics></math>
+it tends to multiply.</p>
+<p>In a large random network with given numbers of friends, the person
+you arrive at is chosen in proportion to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>,
+and has
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k-1</annotation></semantics></math>
+other links. So</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>κ</mi><mo>=</mo><mfrac><mrow><mo stretchy="false" form="prefix">⟨</mo><mi>k</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>k</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="false" form="postfix">⟩</mo></mrow><mrow><mo stretchy="false" form="prefix">⟨</mo><mi>k</mi><mo stretchy="false" form="postfix">⟩</mo></mrow></mfrac><mo>,</mo></mrow><annotation encoding="application/x-tex">
+\kappa = \frac{\langle k(k-1)\rangle}{\langle k\rangle},
+</annotation></semantics></math></p>
+<p>and a giant cluster exists when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>κ</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\kappa &gt; 1</annotation></semantics></math>.
+If links are placed completely at random with average
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>,
+then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>κ</mi><mo>=</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">\kappa = c</annotation></semantics></math>,
+which gives the threshold of one friend each. If a few people have
+enormous
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>,
+then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><msup><mi>k</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">⟩</mo></mrow><annotation encoding="application/x-tex">\langle k^2\rangle</annotation></semantics></math>
+is large and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>κ</mi><annotation encoding="application/x-tex">\kappa</annotation></semantics></math>
+can exceed 1 even when most people have very few links.</p>
+</details>
+<h2 id="small-worlds-and-hubs">Small worlds and hubs</h2>
+<p>Real friendships are not random. Your friends tend to know each
+other. Yet the world also seems small: chains of a handful of
+acquaintances connect distant strangers. In 1998 Duncan Watts and Steven
+Strogatz showed how both can be true. Take a network of tight local
+circles and add a few random long-distance links. The circles survive
+almost intact, while the typical distance between two people
+collapses.</p>
+<p>Some networks are also very unequal, with most members having few
+links and a few having huge numbers. Albert-László Barabási and Réka
+Albert showed that this arises naturally if newcomers prefer to link to
+those who already have many links. It is often said that such networks
+follow a <strong>power law</strong>, meaning no typical scale at all.
+That claim has been oversold: a 2019 study by Anna Broido and Aaron
+Clauset tested nearly a thousand networks and found strict power laws
+rare. The safer statement is that inequality in attention is often very
+large.</p>
+<h2 id="who-gets-to-be-wise">Who gets to be wise?</h2>
+<p>Chapter 2 showed that a crowd is wise when its members’ errors are
+separate. Networks decide how separate they stay.</p>
+<p>Suppose everyone repeatedly replaces her estimate with an average of
+her own and her contacts’. Over time the whole connected group agrees.
+What it agrees on is a weighted average of the first opinions, and the
+weights depend on position. Someone everyone listens to counts for far
+more than someone nobody hears. Benjamin Golub and Matthew Jackson
+showed that such a society approaches the truth as it grows only if no
+one’s share of influence stays large. <strong>A star whom everyone
+follows caps the wisdom of the crowd</strong>, for the same reason that
+a voting bloc did in Chapter 2.</p>
+<details class="box math"><summary>Math 8.3: averaging with neighbors</summary>
+<p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">x(t)</annotation></semantics></math>
+be the list of everyone’s estimates and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><annotation encoding="application/x-tex">T_{ij}</annotation></semantics></math>
+the weight that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>
+gives to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>,
+with each row adding to 1. Then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>T</mi><mspace width="0.167em"></mspace><mi>x</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">x(t+1) = T\,x(t)</annotation></semantics></math>.
+If the network is connected and not perfectly periodic, everyone
+converges to</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mo>*</mo></msup><mo>=</mo><munder><mo>∑</mo><mi>i</mi></munder><msub><mi>π</mi><mi>i</mi></msub><mspace width="0.167em"></mspace><msub><mi>x</mi><mi>i</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mi>π</mi><mo>=</mo><mi>π</mi><mi>T</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">
+x^* = \sum_i \pi_i\, x_i(0), \qquad \pi = \pi T.
+</annotation></semantics></math></p>
+<p>Here
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>π</mi><mi>i</mi></msub><annotation encoding="application/x-tex">\pi_i</annotation></semantics></math>
+is person
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>’s
+<em>influence</em>. If the first estimates are independent with variance
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math>,
+the consensus has variance
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><msub><mo>∑</mo><mi>i</mi></msub><msubsup><mi>π</mi><mi>i</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\sigma^2\sum_i\pi_i^2</annotation></semantics></math>.
+With equal influence this is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">\sigma^2/n</annotation></semantics></math>,
+which vanishes. If one person keeps a share
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>π</mi><mn>1</mn></msub><mo>=</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">\pi_1 = 0.2</annotation></semantics></math>
+however large the society, the variance never falls below
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.04</mn><mspace width="0.167em"></mspace><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">0.04\,\sigma^2</annotation></semantics></math>:
+the crowd is no better than 25 people. This is the model of Morris
+DeGroot (1974).</p>
+</details>
+<h2 id="why-dont-we-all-agree">Why don’t we all agree?</h2>
+<p>If people keep averaging, they end up agreeing. Obviously they don’t.
+One reason is that we do not listen to everyone equally. We discount
+views too far from our own.</p>
+<p>In the <strong>bounded confidence</strong> model, two people who meet
+move towards each other only if they already differ by less than some
+amount. If people are open-minded, meaning that amount is large,
+everyone converges on one view. If they are not, the population splits
+into two, three or more camps that stop influencing each other
+altogether. Nobody intends to form camps.</p>
+<div class="sim" id="sim-opinions"><p class="boxtitle">Simulation: who will you listen to?</p>
+<p class="key">500 people start with opinions spread evenly from one extreme to the other. Random pairs meet. If they differ by less than the limit, each moves halfway to the other.</p>
+<label>Largest difference a person will engage with <output></output><input type="range" id="op-e" min="5" max="60" value="15" data-unit="% of the scale"></label>
+<p><button type="button" id="op-go">Run again</button></p>
+<svg viewBox="0 0 360 200" role="img" aria-label="Each dot traces one person&#39;s opinion over time"></svg>
+<p class="result" id="op-out" aria-live="polite"></p></div>
+
+<p>Robert Axelrod studied a related model of culture, in which people
+who already share something are more likely to interact, and interaction
+makes them more alike. Local agreement grows, and yet distinct regions
+can survive indefinitely, because neighbors who share nothing stop
+talking. Becoming more similar to those you talk to does not mean that
+everyone ends up similar.</p>
+<h2 id="organizations-the-iron-law">Organizations: the iron law</h2>
+<p>In 1911 Robert Michels studied the socialist parties of his time,
+which were committed to equality, and found them run by small entrenched
+groups of leaders. He called it the <strong>iron law of
+oligarchy</strong>: large organizations need coordinators, coordinators
+control information and meetings, and control of information becomes
+control of the organization.</p>
+<p>The network view shows why size pushes this way. With ten members,
+everyone can talk to everyone: 45 pairs. With a thousand there are about
+half a million pairs. Nobody can maintain them, so communication passes
+through a few, and those few acquire the influence in Math 8.3. “Iron”
+is too strong: organizations differ widely, and rules such as term
+limits, open records and lotteries (Chapter 3) push the other way. The
+pressure is real, though.</p>
+<aside class="box paradox"><p class="boxtitle">Paradox: a new road makes everyone slower</p>
+<p>In 1968 the mathematician Dietrich Braess showed that adding a road
+to a network can make every driver’s journey longer, when each chooses
+the best route for herself. The new shortcut tempts everyone onto the
+same congested stretches. The lesson carries over with care: adding a
+connection, including a new channel of communication, does not
+automatically help, because it changes what everyone else chooses.</p>
+</aside>
+<aside class="box screen"><p class="boxtitle">In fiction: small councils</p>
+<p>In <em>Game of Thrones</em>, much of the struggle is over who sits on
+the Small Council and who has the king’s ear, and characters such as
+Varys and Littlefinger hold little land or military force. Their power
+is their position in the network: they hear what others do not and
+decide who hears it next.</p>
+</aside>
+<h2 id="what-we-assumed-7">What we assumed</h2>
+<ul>
+<li><strong>Links are fixed.</strong> In life people drop contacts they
+disagree with, so networks and opinions change together.</li>
+<li><strong>Random network formulas.</strong> Real networks are
+clustered, which shifts thresholds.</li>
+<li><strong>People average or imitate.</strong> Some react by moving
+away.</li>
+<li><strong>Influence can be measured.</strong> Who actually persuades
+whom is very hard to observe.</li>
+</ul>
+<h2 id="the-chapter-in-three-sentences-7">The chapter in three
+sentences</h2>
+<p>The structure of who hears whom decides whether information can
+travel, whose opinion counts and whether a crowd can be wise.
+Well-connected people are over-represented in what each of us sees.
+Agreement, division and leadership by a few can all arise from the
+network without anyone planning them.</p>
+<h2 id="sources-and-further-reading-7">Sources and further reading</h2>
+<ul>
+<li>S. L. Feld, “Why Your Friends Have More Friends than You Do,”
+<em>American Journal of Sociology</em> 96 (1991).</li>
+<li>N. A. Christakis and J. H. Fowler, “Social Network Sensors for Early
+Detection of Contagious Outbreaks,” <em>PLoS ONE</em> 5 (2010).</li>
+<li>K. Lerman, X. Yan and X.-Z. Wu, “The ‘Majority Illusion’ in Social
+Networks,” <em>PLoS ONE</em> 11 (2016).</li>
+<li>D. J. Watts and S. H. Strogatz, “Collective Dynamics of
+‘Small-World’ Networks,” <em>Nature</em> 393 (1998).</li>
+<li>A.-L. Barabási and R. Albert, “Emergence of Scaling in Random
+Networks,” <em>Science</em> 286 (1999).</li>
+<li>A. D. Broido and A. Clauset, “Scale-Free Networks Are Rare,”
+<em>Nature Communications</em> 10 (2019).</li>
+<li>B. Golub and M. O. Jackson, “Naïve Learning in Social Networks and
+the Wisdom of Crowds,” <em>American Economic Journal:
+Microeconomics</em> 2 (2010).</li>
+<li>G. Deffuant and others, “Mixing Beliefs among Interacting Agents,”
+<em>Advances in Complex Systems</em> 3 (2000).</li>
+<li>R. Axelrod, “The Dissemination of Culture,” <em>Journal of Conflict
+Resolution</em> 41 (1997).</li>
+<li>R. Michels, <em>Political Parties</em> (1911; English translation
+1915).</li>
+<li>D. Braess, “Über ein Paradoxon aus der Verkehrsplanung,”
+<em>Unternehmensforschung</em> 12 (1968).</li>
+</ul>
 <script>
 (()=>{
 const $=id=>document.getElementById(id), pc=x=>x===1?'100%':x===0?'0%':x>0.999&&x<1?'over 99.9%':x<0.001&&x>0?'under 0.1%':(100*x).toFixed(x>0.995||x<0.005?1:0)+'%';
@@ -3142,6 +3673,37 @@ if($('sim-maps')){
   svg.innerHTML=c.map((k,i)=>k?`<rect class="col" x="${22+i*16}" y="${135-120*k/top}" width="12" height="${120*k/top}"/>`:'').join('')
    +Array.from({length:11},(_,k)=>`<text x="${28+k*32}" y="150" text-anchor="middle">${k}</text>`).join('')+'<text x="180" y="165" text-anchor="middle">Districts won by Blue, in 1,000 maps</text>'});
  ['mp-v','mp-c'].forEach(i=>$(i).addEventListener('input',reset));reset();
+}
+
+/* noisy voter model on a grid */
+if($('sim-voter')){
+ const S=50,N=2500,cv=$('sim-voter').querySelector('canvas'),g=cv.getContext('2d');
+ const E=[0,0.0002,0.0005,0.001,0.002,0.005,0.01,0.02,0.05,0.15,0.5];
+ let s,timer=null,t=0;
+ const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+ const draw=()=>{const a=css('--acc'),l=css('--line');let k=0;g.clearRect(0,0,300,300);for(let i=0;i<N;i++){k+=s[i];g.fillStyle=s[i]?a:l;g.fillRect((i%S)*6,(i/S|0)*6,6,6)}
+  $('vm-out').textContent=`Round ${t}: ${Math.round(100*k/N)}% hold the blue opinion.`+(k===0||k===N?(E[+$('vm-e').value]?' Total agreement, for now.':' Total agreement. Without noise it is permanent.'):'')};
+ const label=()=>{const e=E[+$('vm-e').value];$('vm-e').parentNode.querySelector('output').textContent=e?(100*e)+'%':'none'};
+ const stop=()=>{clearInterval(timer);timer=null;$('vm-go').textContent='Start'};
+ const reset=()=>{stop();t=0;s=Uint8Array.from({length:N},()=>Math.random()<0.5);label();draw()};
+ const step=()=>{const e=E[+$('vm-e').value],any=$('vm-all').checked;for(let r=0;r<5;r++){t++;for(let n=0;n<N;n++){const i=Math.random()*N|0;
+    if(Math.random()<e){s[i]=Math.random()<0.5;continue}
+    let j;if(any)j=Math.random()*N|0;else{const x=i%S,y=i/S|0,d=Math.random()*4|0;j=((y+(d===0)-(d===1)+S)%S)*S+(x+(d===2)-(d===3)+S)%S}s[i]=s[j]}}
+  draw()};
+ $('vm-go').addEventListener('click',()=>{if(timer)return stop();timer=setInterval(step,80);$('vm-go').textContent='Pause'});
+ $('vm-new').addEventListener('click',reset);$('vm-e').addEventListener('input',()=>{label()});reset();
+}
+
+/* bounded confidence */
+if($('sim-opinions')){
+ const svg=$('sim-opinions').querySelector('svg');
+ const run=()=>{show($('op-e'));const eps=$('op-e').value/100,N=500,x=Array.from({length:N},(_,i)=>(i+0.5)/N),T=60,tr=Array.from({length:100},(_,i)=>[x[i*5+2]]);
+  for(let t=0;t<T;t++){for(let m=0;m<N;m++){const i=Math.random()*N|0,j=Math.random()*N|0;if(Math.abs(x[i]-x[j])<eps){const a=(x[i]+x[j])/2;x[i]=x[j]=a}}tr.forEach((p,i)=>p.push(x[i*5+2]))}
+  const v=[...x].sort((a,b)=>a-b);let start=0;const camps=[];for(let i=1;i<=N;i++)if(i===N||v[i]-v[i-1]>0.03){if(i-start>=25)camps.push(i-start);start=i}
+  svg.innerHTML=tr.map(p=>`<polyline fill="none" style="stroke:var(--acc)" stroke-width="0.8" opacity="0.55" points="${p.map((y,t)=>(30+t*320/T).toFixed(1)+','+(175-160*y).toFixed(1)).join(' ')}"/>`).join('')
+   +'<text x="24" y="18" text-anchor="end">1</text><text x="24" y="178" text-anchor="end">0</text><text x="190" y="193" text-anchor="middle">Time</text>';
+  $('op-out').textContent=camps.length===1?'The population ends in one camp.':`The population ends in ${camps.length} camps holding at least 5% of people each.`};
+ $('op-e').addEventListener('input',run);$('op-go').addEventListener('click',run);run();
 }
 })();
 </script>
